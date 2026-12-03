@@ -121,7 +121,17 @@
   .side-links li{font-size:12px;padding:1px 0}
   .side-links li a{display:flex;justify-content:space-between}
   .side-links li a em{font-style:normal;color:var(--muted)}
-  .portrait{width:100%;aspect-ratio:4/3;background:#fff;border:1px solid #CFE3D8;display:grid;place-items:center;color:var(--green-600);font-size:12px;margin-bottom:8px}
+  .slider{position:relative;aspect-ratio:1/1;overflow:hidden;border:1px solid #CFE3D8;background:#fff;margin-bottom:8px}
+  .slide{position:absolute;inset:0;opacity:0;transform:scale(1.04);transition:opacity .9s ease,transform 5s ease;display:flex;flex-direction:column;color:#fff}
+  .slide.on{opacity:1;transform:scale(1);z-index:1}
+  .slide svg{display:block;width:100%;flex:1;min-height:0}
+  .slide figcaption{padding:8px 10px 9px;background:var(--green-800);border-top:3px solid var(--green-400);font-family:var(--cond);font-size:14px;letter-spacing:.03em;text-transform:uppercase;line-height:1.2}
+  .slide figcaption small{display:block;font-family:var(--sans);text-transform:none;letter-spacing:0;font-size:11px;opacity:.85;margin-top:2px}
+  .slide:hover{text-decoration:none}
+  .dots{display:flex;justify-content:center;gap:6px;margin:4px 0 10px}
+  .dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:#A9CDB9;cursor:pointer;transition:.2s}
+  .dots button.on{background:var(--green-700);width:22px;border-radius:5px}
+  .dots button:focus-visible{outline:2px solid var(--green-700);outline-offset:2px}
   .side-text{font-size:12.5px;color:var(--ink)}
   .side-badge{display:flex;align-items:center;gap:10px;padding:8px 0}
   .side-badge .dot{width:40px;height:40px;border-radius:6px;background:#fff;display:grid;place-items:center;font-family:var(--cond);color:var(--green-800);font-size:15px}
@@ -204,8 +214,54 @@
 
   <aside>
     <div class="side-block">
+      <div class="side-title">Thématiques en images</div>
+      <div class="slider" id="slider">
+        <a class="slide on" href="#economie"><svg viewBox="0 0 240 180" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Économie : pièces et croissance">
+          <rect width="240" height="180" fill="#E4F1EA"/><circle cx="196" cy="40" r="20" fill="#fff"/>
+          <path d="M0 150h240" stroke="#B9D9C8" stroke-width="2"/>
+          <g fill="#4FB58A"><rect x="30" y="122" width="22" height="28" rx="2"/><rect x="62" y="104" width="22" height="46" rx="2"/><rect x="94" y="112" width="22" height="38" rx="2"/><rect x="126" y="86" width="22" height="64" rx="2"/><rect x="158" y="70" width="22" height="80" rx="2"/></g>
+          <path d="M26 112l34-22 32 10 34-28 36-20 34-14" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#0F4D3A" stroke-width="4"/>
+          <path d="M184 30l14-2-4 13" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#0F4D3A" stroke-width="4"/>
+          <g fill="#F2C94C" stroke="#C9A227" stroke-width="2"><ellipse cx="208" cy="142" rx="16" ry="5"/><ellipse cx="208" cy="134" rx="16" ry="5"/><ellipse cx="208" cy="126" rx="16" ry="5"/><ellipse cx="208" cy="118" rx="16" ry="5"/></g>
+        </svg><figcaption>Économie<small>Croissance, pauvreté, résilience</small></figcaption></a>
+
+        <a class="slide" href="#impact"><svg viewBox="0 0 240 180" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Évaluation d'impact : groupe traité et groupe témoin">
+          <rect width="240" height="180" fill="#F4FAF7"/>
+          <rect x="14" y="20" width="98" height="104" rx="8" fill="#E4F1EA"/><rect x="128" y="20" width="98" height="104" rx="8" fill="#fff" stroke="#CFE3D8" stroke-width="2"/>
+          <g fill="#1B7A58"><circle cx="40" cy="48" r="8"/><circle cx="64" cy="48" r="8"/><circle cx="88" cy="48" r="8"/><path d="M30 74a10 10 0 0 1 20 0zM54 74a10 10 0 0 1 20 0zM78 74a10 10 0 0 1 20 0z"/></g>
+          <g fill="#A9CDB9"><circle cx="154" cy="48" r="8"/><circle cx="178" cy="48" r="8"/><circle cx="202" cy="48" r="8"/><path d="M144 74a10 10 0 0 1 20 0zM168 74a10 10 0 0 1 20 0zM192 74a10 10 0 0 1 20 0z"/></g>
+          <rect x="40" y="88" width="46" height="26" rx="3" fill="#0F4D3A"/><rect x="154" y="100" width="46" height="14" rx="3" fill="#A9CDB9"/>
+          <text x="63" y="140" font-family="Open Sans,Arial" font-size="11" fill="#0F4D3A" text-anchor="middle">Traités</text>
+          <text x="177" y="140" font-family="Open Sans,Arial" font-size="11" fill="#66716C" text-anchor="middle">Témoins</text>
+          <circle cx="120" cy="72" r="15" fill="#F2C94C"/><text x="120" y="78" font-family="Oswald,Arial" font-size="17" font-weight="600" fill="#0A3A2A" text-anchor="middle">Δ</text>
+        </svg><figcaption>Évaluation d'impact<small>Mesurer ce qui marche vraiment</small></figcaption></a>
+
+        <a class="slide" href="#planification"><svg viewBox="0 0 240 180" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Politiques publiques : institution et feuille de route">
+          <rect width="240" height="180" fill="#E4F1EA"/>
+          <path d="M26 58L76 32l50 26z" fill="#0F4D3A"/><rect x="30" y="58" width="92" height="6" fill="#146247"/>
+          <g fill="#fff"><rect x="36" y="66" width="10" height="46"/><rect x="56" y="66" width="10" height="46"/><rect x="76" y="66" width="10" height="46"/><rect x="96" y="66" width="10" height="46"/></g>
+          <rect x="26" y="112" width="100" height="8" fill="#146247"/><rect x="20" y="120" width="112" height="6" fill="#0F4D3A"/>
+          <path d="M140 140c20 0 14-34 36-34s14-34 40-34" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#fff" stroke-width="10"/>
+          <path d="M140 140c20 0 14-34 36-34s14-34 40-34" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#4FB58A" stroke-width="3" stroke-dasharray="6 6"/>
+          <g stroke="#fff" stroke-width="2"><circle cx="140" cy="140" r="7" fill="#1B7A58"/><circle cx="176" cy="106" r="7" fill="#1B7A58"/></g>
+          <path d="M216 72V44" stroke="#0F4D3A" stroke-width="3"/><path d="M216 44h18l-5 6 5 6h-18z" fill="#F2C94C"/>
+        </svg><figcaption>Politiques publiques<small>Planifier, prioriser, suivre</small></figcaption></a>
+
+        <a class="slide" href="#notes"><svg viewBox="0 0 240 180" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Données et méthodes : nuage de points et droite de régression">
+          <rect width="240" height="180" fill="#F4FAF7"/>
+          <rect x="34" y="22" width="172" height="110" rx="8" fill="#0F4D3A"/><rect x="42" y="30" width="156" height="94" rx="3" fill="#fff"/>
+          <path d="M20 132h200l-14 16H34z" fill="#146247"/>
+          <path d="M54 112V40M54 112h132" stroke="#A9CDB9" stroke-width="2"/>
+          <g fill="#4FB58A"><circle cx="66" cy="100" r="3.5"/><circle cx="78" cy="94" r="3.5"/><circle cx="88" cy="98" r="3.5"/><circle cx="98" cy="84" r="3.5"/><circle cx="110" cy="88" r="3.5"/><circle cx="120" cy="74" r="3.5"/><circle cx="132" cy="78" r="3.5"/><circle cx="142" cy="64" r="3.5"/><circle cx="154" cy="68" r="3.5"/><circle cx="166" cy="54" r="3.5"/><circle cx="176" cy="50" r="3.5"/></g>
+          <path d="M60 104L182 48" stroke="#0F4D3A" stroke-width="3" stroke-linecap="round"/>
+          <text x="120" y="168" font-family="Oswald,Arial" font-size="13" fill="#146247" text-anchor="middle">y = α + βx + ε</text>
+        </svg><figcaption>Données &amp; méthodes<small>Notes, billets et outils</small></figcaption></a>
+      </div>
+      <div class="dots" id="dots"></div>
+    </div>
+
+    <div class="side-block">
       <div class="side-title">L'auteur</div>
-      <div class="portrait">Votre photo</div>
       <p class="side-text">Économiste. Remplacez ce texte par une présentation courte (2–3 lignes). <a href="#apropos">En savoir plus</a></p>
     </div>
 
@@ -353,6 +409,22 @@ document.getElementById("sideThemes").innerHTML = ["economie","impact","planific
 document.getElementById("sideLatest").innerHTML = sorted().slice(0,4)
   .map(e => `<li><a href="#${e.rubrique}">${esc(e.titre.replace(/^Exemple — /,""))}</a></li>`).join("");
 document.getElementById("yr").textContent = new Date().getFullYear();
+
+// Diaporama des thématiques
+{
+  const slides=[...document.querySelectorAll("#slider .slide")], dots=document.getElementById("dots");
+  let i=0, timer=null;
+  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  dots.innerHTML=slides.map((s,k)=>`<button aria-label="Image ${k+1}" class="${k?"":"on"}"></button>`).join("");
+  const btns=[...dots.children];
+  const show=k=>{slides[i].classList.remove("on");btns[i].classList.remove("on");i=(k+slides.length)%slides.length;slides[i].classList.add("on");btns[i].classList.add("on");};
+  const start=()=>{if(!reduce){clearInterval(timer);timer=setInterval(()=>show(i+1),4000);}};
+  btns.forEach((b,k)=>b.addEventListener("click",()=>{show(k);start();}));
+  const box=document.getElementById("slider");
+  box.addEventListener("mouseenter",()=>clearInterval(timer));
+  box.addEventListener("mouseleave",start);
+  start();
+}
 
 window.addEventListener("hashchange", render);
 render();
