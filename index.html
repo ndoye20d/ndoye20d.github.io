@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Votre Nom — Recherche en économie &amp; politiques publiques</title>
+<meta name="description" content="Recherches en économie, évaluation d'impact et planification des politiques publiques.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green-900:#0A3A2A;
+    --green-800:#0F4D3A;
+    --green-700:#146247;
+    --green-600:#1B7A58;
+    --green-400:#4FB58A;
+    --green-100:#E4F1EA;
+    --green-50:#F4FAF7;
+    --ink:#1E2723;
+    --muted:#66716C;
+    --line:#D6DDD9;
+    --cond:"Oswald", "Arial Narrow", Impact, sans-serif;
+    --sans:"Open Sans", Arial, Helvetica, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:14px;line-height:1.6}
+  a{color:var(--green-700);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* Barre utilitaire */
+  .topbar{border-top:4px solid var(--green-800);border-bottom:1px solid var(--line);font-size:12px}
+  .topbar .wrap{display:flex;justify-content:flex-end;gap:18px;height:30px;align-items:center}
+  .topbar a{color:var(--muted)}
+
+  /* En-tête */
+  .masthead .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:22px;gap:20px;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:14px;color:var(--ink)}
+  .logo:hover{text-decoration:none}
+  .logo-mark{width:62px;height:62px;border-radius:50%;background:var(--green-800);display:grid;place-items:center;flex-shrink:0;box-shadow:inset 0 0 0 4px var(--green-700)}
+  .logo-mark span{font-family:var(--cond);color:#fff;font-size:22px;letter-spacing:.02em}
+  .logo-text strong{display:block;font-family:var(--cond);font-weight:500;font-size:30px;line-height:1;color:var(--green-800);letter-spacing:.01em}
+  .logo-text small{display:block;font-size:12.5px;color:var(--muted);margin-top:6px}
+  .tagline{font-family:var(--cond);font-size:22px;font-weight:600;text-transform:uppercase;letter-spacing:.02em;color:var(--ink);text-align:right;line-height:1.15}
+  .tagline em{font-style:normal;color:var(--green-600)}
+
+  /* Menu */
+  .mainnav{border-bottom:1px solid var(--line)}
+  .mainnav ul{display:flex;flex-wrap:wrap;list-style:none}
+  .mainnav a{display:block;padding:10px 16px 12px;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+  .mainnav li:first-child a{padding-left:0}
+  .mainnav a:hover,.mainnav a.active{color:var(--green-800);border-bottom-color:var(--green-600);text-decoration:none}
+  .menu-btn{display:none}
+
+  /* Mise en page */
+  .layout{display:grid;grid-template-columns:1fr 250px;gap:28px;margin-top:22px}
+
+  /* Bandeau */
+  .banner{position:relative;height:240px;overflow:hidden;
+    background:
+      linear-gradient(115deg,rgba(10,58,42,.25),rgba(10,58,42,.65)),
+      url("banniere.jpg") center/cover,
+      repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.05) 46px 48px),
+      linear-gradient(135deg,var(--green-900),var(--green-700) 60%,var(--green-600));}
+  .banner svg{position:absolute;right:24px;bottom:0;width:58%;height:85%;opacity:.22}
+  .banner-label{position:absolute;left:16px;bottom:18px;background:#fff;color:var(--ink);font-family:var(--cond);font-size:21px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;padding:8px 16px;border-left:5px solid var(--green-600)}
+
+  /* Colonne principale */
+  .content{padding:26px 0 40px}
+  .section-title{font-family:var(--cond);font-size:15px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--ink);border-left:3px solid var(--green-600);padding-left:10px;margin-bottom:14px}
+  .crumb{font-size:12.5px;margin-bottom:14px}
+  .crumb b{display:block;font-size:12.5px}
+  .intro{font-size:13.5px;color:var(--ink);margin-bottom:18px;max-width:640px}
+  .subhead{font-size:12.5px;font-weight:600;margin:16px 0 4px}
+
+  .entry{padding:2px 0 16px;border-bottom:1px solid #BFC8C3;margin-bottom:16px}
+  .entry-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;border-left:3px solid var(--green-600);padding:8px 0 8px 10px;margin:10px 0 4px}
+  .entry-head h3{font-family:var(--cond);font-size:15px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;color:var(--ink);line-height:1.3}
+  .entry-meta{font-size:11px;color:var(--muted);text-align:right;padding-top:2px}
+  .entry-tags{margin:6px 0 4px}
+  .tag{display:inline-block;font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--green-800);background:var(--green-100);padding:1px 8px;margin-right:4px;border-radius:2px}
+  .entry p{font-size:13px;margin-top:6px}
+  .entry .more{display:flex;gap:14px;justify-content:space-between;align-items:center;margin-top:6px;font-size:12.5px;flex-wrap:wrap}
+  .entry .more .readmore{font-size:11px;color:var(--muted)}
+  .empty{color:var(--muted);padding:20px 0}
+  .note-ex{font-size:12px;color:var(--muted);background:var(--green-50);border:1px dashed var(--green-400);padding:8px 12px;margin-bottom:18px}
+
+  .searchbox{display:flex;gap:0;margin:4px 0 18px}
+  .searchbox input{flex:1;border:1px solid var(--line);border-right:0;padding:7px 10px;font:13px var(--sans);outline:none}
+  .searchbox input:focus{border-color:var(--green-600)}
+  .searchbox span{background:var(--green-800);color:#fff;font-family:var(--cond);text-transform:uppercase;font-size:12px;letter-spacing:.06em;padding:8px 14px}
+
+  /* Barre latérale */
+  aside{padding-top:2px}
+  .side-block{margin-bottom:26px}
+  .side-title{font-family:var(--sans);font-size:14px;color:var(--ink);border-left:3px solid var(--green-600);padding:2px 0 2px 8px;margin-bottom:12px}
+  .side-box{border:1px solid var(--line);padding:4px 10px 10px}
+  .side-box .side-title{border-left:none;padding-left:0;border-bottom:1px solid var(--line);padding-bottom:6px;margin:4px 0 8px}
+  .side-links{list-style:none}
+  .side-links li{font-size:12px;padding:1px 0}
+  .side-links li a{display:flex;justify-content:space-between}
+  .side-links li a em{font-style:normal;color:var(--muted)}
+  .portrait{width:100%;aspect-ratio:4/3;background:var(--green-50);border:1px solid var(--line);display:grid;place-items:center;color:var(--green-600);font-size:12px;margin-bottom:8px}
+  .side-text{font-size:12.5px;color:var(--ink)}
+  .side-badge{display:flex;align-items:center;gap:10px;padding:8px 0}
+  .side-badge .dot{width:40px;height:40px;border-radius:6px;background:var(--green-100);display:grid;place-items:center;font-family:var(--cond);color:var(--green-800);font-size:15px}
+  .side-badge span{font-size:12px;line-height:1.3}
+
+  footer{margin-top:30px;background:var(--green-900);color:rgba(255,255,255,.8);font-size:12px}
+  footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px}
+  footer a{color:#fff}
+
+  @media (max-width:820px){
+    .layout{grid-template-columns:1fr}
+    .tagline{text-align:left;font-size:18px}
+    .menu-btn{display:block;background:none;border:0;font-family:var(--cond);text-transform:uppercase;letter-spacing:.06em;padding:10px 0;color:var(--green-800);cursor:pointer;font-size:14px}
+    .mainnav ul{display:none;flex-direction:column}
+    .mainnav ul.open{display:flex}
+    .mainnav li:first-child a{padding-left:16px}
+    .banner{height:180px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <a href="#apropos">À propos</a>
+  <a href="#contact">Contact</a>
+</div></div>
+
+<header class="masthead"><div class="wrap">
+  <a class="logo" href="#accueil">
+    <span class="logo-mark"><span>VN</span></span>
+    <span class="logo-text">
+      <strong>Votre Nom</strong>
+      <small>Économie · Évaluation d'impact · Politiques publiques</small>
+    </span>
+  </a>
+  <div class="tagline">Le carnet de recherche<br>de <em>l'économie appliquée</em></div>
+</div></header>
+
+<nav class="mainnav"><div class="wrap">
+  <button class="menu-btn" onclick="document.querySelector('.mainnav ul').classList.toggle('open')">☰ Menu</button>
+  <ul id="menu"></ul>
+</div></nav>
+
+<div class="wrap layout">
+  <main>
+    <div class="banner">
+      <svg viewBox="0 0 400 200" preserveAspectRatio="none" fill="#fff">
+        <rect x="10"  y="120" width="34" height="80"/><rect x="60"  y="90"  width="34" height="110"/>
+        <rect x="110" y="105" width="34" height="95"/><rect x="160" y="60"  width="34" height="140"/>
+        <rect x="210" y="75"  width="34" height="125"/><rect x="260" y="35"  width="34" height="165"/>
+        <rect x="310" y="50"  width="34" height="150"/><rect x="360" y="10"  width="34" height="190"/>
+      </svg>
+      <div class="banner-label" id="bannerLabel">Accueil</div>
+    </div>
+    <div class="content" id="content"></div>
+  </main>
+
+  <aside>
+    <div class="side-block">
+      <div class="side-title">L'auteur</div>
+      <div class="portrait">Votre photo</div>
+      <p class="side-text">Économiste. Remplacez ce texte par une présentation courte (2–3 lignes). <a href="#apropos">En savoir plus</a></p>
+    </div>
+
+    <div class="side-block">
+      <div class="side-title">Affiliations</div>
+      <div class="side-badge"><div class="dot">U</div><span>Votre université<br>ou institution</span></div>
+      <div class="side-badge"><div class="dot">L</div><span>Votre laboratoire<br>ou réseau</span></div>
+    </div>
+
+    <div class="side-block side-box">
+      <div class="side-title">Thématiques</div>
+      <ul class="side-links" id="sideThemes"></ul>
+    </div>
+
+    <div class="side-block side-box">
+      <div class="side-title">Derniers ajouts</div>
+      <ul class="side-links" id="sideLatest"></ul>
+    </div>
+
+    <div class="side-block side-box">
+      <div class="side-title">Me suivre</div>
+      <ul class="side-links">
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">Google Scholar</a></li>
+        <li><a href="#">ResearchGate</a></li>
+        <li><a href="#">GitHub</a></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<footer><div class="wrap">
+  <span>© <span id="yr"></span> Votre Nom — Recherche en économie &amp; politiques publiques</span>
+  <span>Les opinions exprimées n'engagent que leur auteur.</span>
+</div></footer>
+
+<script>
+/* =====================================================================
+   VOS CONTENUS — modifiez uniquement cette liste
+   rubrique : "economie" | "impact" | "planification" | "notes"
+   type     : "Article", "Document de travail", "Note de politique", "Billet"…
+   ===================================================================== */
+const ENTREES = [
+  { rubrique:"impact", type:"Document de travail", date:"2026-10",
+    titre:"Exemple — Effets d'un programme de transferts monétaires sur la sécurité alimentaire",
+    resume:"Remplacez par le résumé de l'étude : question de recherche, données, méthode d'identification et principaux résultats.",
+    lien:"#", lienTexte:"Télécharger le PDF", motsCles:["RCT","Protection sociale"] },
+  { rubrique:"economie", type:"Article", date:"2026-06",
+    titre:"Exemple — Chocs climatiques et dynamiques de pauvreté",
+    resume:"Remplacez par le résumé de l'article et la revue de publication.",
+    lien:"#", lienTexte:"Lire l'article", motsCles:["Pauvreté","Climat"] },
+  { rubrique:"planification", type:"Note de politique", date:"2026-03",
+    titre:"Exemple — Prioriser les investissements publics à partir des données probantes",
+    resume:"Remplacez par une présentation courte de la note et de ses recommandations.",
+    lien:"#", lienTexte:"Lire la note", motsCles:["Budget","Cadre de résultats"] },
+  { rubrique:"notes", type:"Billet", date:"2026-11",
+    titre:"Exemple — Différence-en-différences : ce qui a changé depuis 2020",
+    resume:"Un billet court sur les nouveaux estimateurs pour les adoptions échelonnées.",
+    lien:"#", lienTexte:"Lire le billet", motsCles:["Méthodes"] }
+];
+
+const RUBRIQUES = {
+  accueil:       { menu:"Accueil",             bandeau:"Accueil" },
+  economie:      { menu:"Économie",            bandeau:"Économie",
+                   intro:"Travaux sur la croissance, la pauvreté, les inégalités et la résilience face aux chocs." },
+  impact:        { menu:"Évaluation d'impact", bandeau:"Évaluation d'impact",
+                   intro:"Mesure des effets causaux des programmes et des réformes : essais randomisés, méthodes quasi-expérimentales, analyse coût-efficacité." },
+  planification: { menu:"Politiques publiques",bandeau:"Planification des politiques",
+                   intro:"Appui à la conception, à la priorisation et au suivi des stratégies nationales et sectorielles." },
+  notes:         { menu:"Notes & billets",     bandeau:"Notes & billets",
+                   intro:"Réflexions courtes, notes méthodologiques et commentaires sur l'actualité économique." },
+  apropos:       { menu:"À propos",            bandeau:"À propos" },
+  contact:       { menu:"Contact",             bandeau:"Contact" }
+};
+
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const MOIS = ["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
+const fmtDate = d => { const [y,m] = d.split("-"); return (m ? MOIS[+m-1]+" " : "") + y; };
+const sorted = () => [...ENTREES].sort((a,b) => b.date.localeCompare(a.date));
+
+function entryHTML(e){
+  return `<article class="entry">
+    <div class="entry-head"><h3>${esc(e.titre)}</h3><div class="entry-meta">${esc(e.type)}<br>${fmtDate(e.date)}</div></div>
+    <div class="entry-tags"><span class="tag">${esc(RUBRIQUES[e.rubrique]?.menu || e.rubrique)}</span>${(e.motsCles||[]).map(k=>`<span class="tag">${esc(k)}</span>`).join("")}</div>
+    <p>${esc(e.resume)}</p>
+    <div class="more"><a href="${esc(e.lien)}">${esc(e.lienTexte || "Consulter")} →</a></div>
+  </article>`;
+}
+
+function listView(items, q){
+  const f = q ? items.filter(e => [e.titre,e.resume,e.type,...(e.motsCles||[])].join(" ").toLowerCase().includes(q)) : items;
+  return f.length ? f.map(entryHTML).join("") : '<p class="empty">Aucun résultat.</p>';
+}
+
+const exNote = '<p class="note-ex">Les contenus affichés sont des <b>exemples à remplacer</b> : modifiez la liste <code>ENTREES</code> en bas du fichier.</p>';
+
+function render(){
+  const key = (location.hash.slice(1) || "accueil");
+  const r = RUBRIQUES[key] ? key : "accueil";
+  document.getElementById("bannerLabel").textContent = RUBRIQUES[r].bandeau;
+  document.querySelectorAll("#menu a").forEach(a => a.classList.toggle("active", a.dataset.k === r));
+  const c = document.getElementById("content");
+
+  if (r === "accueil"){
+    c.innerHTML = `
+      <h2 class="section-title">Bienvenue</h2>
+      <p class="intro">Ce carnet rassemble mes recherches en <b>économie</b>, en <b>évaluation d'impact</b> et en <b>planification des politiques publiques</b> : articles, documents de travail, notes de politique et billets.</p>
+      ${exNote}
+      <div class="searchbox"><input id="q" type="search" placeholder="Rechercher un titre, un mot-clé…"><span>Rechercher</span></div>
+      <h2 class="section-title">Dernières publications</h2>
+      <div id="list">${listView(sorted())}</div>`;
+    document.getElementById("q").addEventListener("input", ev =>
+      document.getElementById("list").innerHTML = listView(sorted(), ev.target.value.trim().toLowerCase()));
+  } else if (r === "apropos"){
+    c.innerHTML = `
+      <h2 class="section-title">À propos</h2>
+      <p class="intro">Remplacez ce texte par votre biographie : formation, parcours, institutions, et ce qui motive vos recherches.</p>
+      <p class="subhead">Domaines de compétence</p>
+      <div class="entry-tags">${["Économie du développement","Inférence causale","Économétrie appliquée","Suivi-évaluation","Planification stratégique","Finances publiques"].map(t=>`<span class="tag">${t}</span>`).join("")}</div>
+      <p class="subhead">Méthodes &amp; outils</p>
+      <p class="intro">Essais randomisés, différence-en-différences, régression sur discontinuité, appariement par score de propension, modélisation de scénarios — Stata, R, Python.</p>`;
+  } else if (r === "contact"){
+    c.innerHTML = `
+      <h2 class="section-title">Contact</h2>
+      <p class="intro">Collaboration de recherche, conférence, relecture ou question sur un travail : n'hésitez pas à m'écrire.</p>
+      <p><b>Email :</b> <a href="mailto:votre.email@exemple.com">votre.email@exemple.com</a></p>`;
+  } else {
+    const items = sorted().filter(e => e.rubrique === r);
+    c.innerHTML = `
+      <h2 class="section-title">${esc(RUBRIQUES[r].bandeau)}</h2>
+      <div class="crumb"><b>Rubrique parente :</b><a href="#accueil">Accueil</a></div>
+      <p class="intro">${esc(RUBRIQUES[r].intro)}</p>
+      <p class="subhead">Les travaux (${items.length})</p>
+      ${listView(items)}`;
+  }
+  window.scrollTo(0,0);
+  document.querySelector(".mainnav ul").classList.remove("open");
+}
+
+// Menu, barre latérale
+document.getElementById("menu").innerHTML = Object.entries(RUBRIQUES)
+  .map(([k,v]) => `<li><a href="#${k}" data-k="${k}">${v.menu}</a></li>`).join("");
+document.getElementById("sideThemes").innerHTML = ["economie","impact","planification","notes"]
+  .map(k => `<li><a href="#${k}">${RUBRIQUES[k].menu}<em>${ENTREES.filter(e=>e.rubrique===k).length}</em></a></li>`).join("");
+document.getElementById("sideLatest").innerHTML = sorted().slice(0,4)
+  .map(e => `<li><a href="#${e.rubrique}">${esc(e.titre.replace(/^Exemple — /,""))}</a></li>`).join("");
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+window.addEventListener("hashchange", render);
+render();
+</script>
+</body>
+</html>
