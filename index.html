@@ -77,14 +77,10 @@
   .layout{display:grid;grid-template-columns:1fr 250px;gap:28px;margin-top:22px}
 
   /* Bandeau */
-  .banner{position:relative;height:240px;overflow:hidden;
-    background:
-      linear-gradient(115deg,rgba(10,58,42,.25),rgba(10,58,42,.65)),
-      url("banniere.jpg") center/cover,
-      repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.05) 46px 48px),
-      linear-gradient(135deg,var(--green-900),var(--green-700) 60%,var(--green-600));}
-  .banner svg{position:absolute;right:24px;bottom:0;width:58%;height:85%;opacity:.22}
-  .banner-label{position:absolute;left:16px;bottom:18px;background:#fff;color:var(--ink);font-family:var(--cond);font-size:21px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;padding:8px 16px;border-left:5px solid var(--green-600)}
+  .banner{position:relative;height:240px;overflow:hidden;background:#3a2616}
+  .banner svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+  .banner::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 60% 45%,transparent 40%,rgba(10,30,20,.55)),linear-gradient(90deg,rgba(10,58,42,.35),transparent 45%)}
+  .banner-label{position:absolute;z-index:2;left:22px;bottom:20px;background:#fff;color:var(--ink);font-family:var(--cond);font-size:22px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;padding:9px 18px;border-left:5px solid var(--green-600);border-radius:0 0 0 14px;box-shadow:0 6px 18px rgba(0,0,0,.3)}
 
   /* Colonne principale */
   .content{padding:26px 0 40px}
@@ -201,12 +197,7 @@
 <div class="wrap layout">
   <main>
     <div class="banner">
-      <svg viewBox="0 0 400 200" preserveAspectRatio="none" fill="#fff">
-        <rect x="10"  y="120" width="34" height="80"/><rect x="60"  y="90"  width="34" height="110"/>
-        <rect x="110" y="105" width="34" height="95"/><rect x="160" y="60"  width="34" height="140"/>
-        <rect x="210" y="75"  width="34" height="125"/><rect x="260" y="35"  width="34" height="165"/>
-        <rect x="310" y="50"  width="34" height="150"/><rect x="360" y="10"  width="34" height="190"/>
-      </svg>
+      <svg id="lib" viewBox="0 0 960 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration : une grande bibliothèque"></svg>
       <div class="banner-label" id="bannerLabel">Accueil</div>
     </div>
     <div class="content" id="content"></div>
@@ -424,6 +415,74 @@ document.getElementById("yr").textContent = new Date().getFullYear();
   box.addEventListener("mouseenter",()=>clearInterval(timer));
   box.addEventListener("mouseleave",start);
   start();
+}
+
+// Bandeau : bibliothèque dessinée en perspective
+{
+  const svg=document.getElementById("lib");
+  let seed=7; const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+  const VP=[600,104], D=0.62;                       // point de fuite, profondeur du mur du fond
+  const L=s=>600*s, R=s=>960-360*s;                 // x des murs gauche/droit à la profondeur s
+  const top=s=>-10+114*s, bot=s=>250-146*s;         // haut/bas des murs
+  const Y=(s,f)=>top(s)+f*(bot(s)-top(s));
+  const P=pts=>`<polygon points="${pts.map(p=>p[0].toFixed(1)+","+p[1].toFixed(1)).join(" ")}"`;
+  const COLS=["#7a2e22","#8c3b26","#5b2a1c","#a0522d","#6b4423","#3f5e3a","#2f4f3f","#8a6d2f","#9b7b3a","#4a3422","#7d5a35","#5e1f1a","#365a48","#b08a46"];
+  const book=()=>{const c=COLS[Math.floor(rnd()*COLS.length)];return c};
+  let o=`<defs>
+    <linearGradient id="ceil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d39a"/><stop offset="1" stop-color="#b98d3f"/></linearGradient>
+    <linearGradient id="flr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3a22"/><stop offset="1" stop-color="#2a1a0f"/></linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b4527"/><stop offset="1" stop-color="#3b2414"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#fff4c9" stop-opacity=".95"/><stop offset=".25" stop-color="#ffd77a" stop-opacity=".55"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+    <radialGradient id="win"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d6ecf5"/></radialGradient>
+  </defs>`;
+  // Plafond à caissons
+  o+=P([[0,-10],[960,-10],[R(D),top(D)],[L(D),top(D)]])+` fill="url(#ceil)"/>`;
+  for(let k=0;k<=12;k++){const xn=-80+k*93, xf=L(D)+(R(D)-L(D))*k/12;o+=`<line x1="${xn}" y1="-10" x2="${xf}" y2="${top(D)}" stroke="#8a6326" stroke-width="${2.4-k%2}" opacity=".7"/>`;}
+  for(const sd of [.12,.24,.34,.43,.5,.56]){o+=`<line x1="${L(sd)}" y1="${top(sd)}" x2="${R(sd)}" y2="${top(sd)}" stroke="#8a6326" stroke-width="${3*(1-sd)}" opacity=".75"/>`;}
+  for(const sd of [.06,.18,.29,.39,.47,.53]){for(let k=1;k<12;k+=2){const xn=-80+k*93+46,xf=L(D)+(R(D)-L(D))*(k+.5)/12,x=xn+(xf-xn)*sd/D;o+=`<circle cx="${x.toFixed(1)}" cy="${top(sd)+3}" r="${2.2*(1-sd)}" fill="#fff3c4" opacity=".8"/>`;}}
+  // Sol + tapis vert
+  o+=P([[0,250],[960,250],[R(D),bot(D)],[L(D),bot(D)]])+` fill="url(#flr)"/>`;
+  o+=P([[380,250],[700,250],[588,bot(D)],[536,bot(D)]])+` fill="#1B7A58"/>`+P([[400,250],[680,250],[582,bot(D)],[542,bot(D)]])+` fill="#146247"/>`;
+  // Mur du fond : rayonnages + fenêtre + horloge
+  const bx0=L(D),bx1=R(D),by0=top(D),by1=bot(D);
+  o+=`<rect x="${bx0}" y="${by0}" width="${bx1-bx0}" height="${by1-by0}" fill="url(#wood)"/>`;
+  for(let r=0;r<6;r++){const ya=by0+8+r*15,yb=ya+12;for(let x=bx0+4;x<bx1-4;){const w=2+rnd()*2.5;if(x>bx0+150&&x<bx0+232){x=bx0+232;continue}o+=`<rect x="${x.toFixed(1)}" y="${(yb-(9+rnd()*3)).toFixed(1)}" width="${w.toFixed(1)}" height="${(yb-ya).toFixed(1)}" fill="${book()}"/>`;x+=w+.4;}o+=`<rect x="${bx0}" y="${yb}" width="${bx1-bx0}" height="2.5" fill="#2a1a0f"/>`;}
+  o+=`<path d="M${bx0+158} ${by1-6}V${by0+34}a33 33 0 0 1 66 0V${by1-6}z" fill="url(#win)"/><path d="M${bx0+191} ${by0+2}V${by1-6}M${bx0+158} ${by0+60}h66" stroke="#6b4527" stroke-width="2"/>`;
+  o+=`<circle cx="${bx0+191}" cy="${by0-6}" r="9" fill="#f6ecd0" stroke="#8a6326" stroke-width="2.5"/><path d="M${bx0+191} ${by0-6}v-6M${bx0+191} ${by0-6}h4" stroke="#3b2414" stroke-width="1.4"/>`;
+  o+=`<circle cx="${bx0+191}" cy="${by0+60}" r="70" fill="url(#glow)" opacity=".5"/>`;
+  // Murs latéraux : rayonnages en perspective
+  const wall=(X,side)=>{
+    let w="";
+    w+=P([[X(0),top(0)],[X(D),top(D)],[X(D),bot(D)],[X(0),bot(0)]])+` fill="url(#wood)"/>`;
+    const rows=[[.10,.20],[.21,.31],[.32,.42],[.53,.63],[.64,.74],[.75,.85]];
+    for(const [fa,fb] of rows){
+      for(let sc=0.005;sc<D-.004;){const ds=(0.0075+rnd()*.006)*(1-sc*1.1);const s2=Math.min(sc+ds,D);const h=.72+rnd()*.25,ft=fb-(fb-fa)*h;
+        w+=P([[X(sc),Y(sc,ft)],[X(s2),Y(s2,ft)],[X(s2),Y(s2,fb)],[X(sc),Y(sc,fb)]])+` fill="${book()}" stroke="#1d120a" stroke-width=".35"/>`;
+        if(rnd()<.35){const fm=ft+(fb-ft)*.2;w+=`<line x1="${X(sc)}" y1="${Y(sc,fm)}" x2="${X(s2)}" y2="${Y(s2,fm)}" stroke="#e0c27a" stroke-width="${.9*(1-sc)}" opacity=".8"/>`;}
+        sc=s2+.0008*(1-sc);}
+      w+=P([[X(0),Y(0,fb)],[X(D),Y(D,fb)],[X(D),Y(D,fb+.025)],[X(0),Y(0,fb+.025)]])+` fill="#24160c"/>`;
+    }
+    // balcon de la galerie
+    w+=P([[X(0),Y(0,.43)],[X(D),Y(D,.43)],[X(D),Y(D,.5)],[X(0),Y(0,.5)]])+` fill="#4a2e19"/>`;
+    w+=`<line x1="${X(0)}" y1="${Y(0,.435)}" x2="${X(D)}" y2="${Y(D,.435)}" stroke="#c9a04e" stroke-width="2.2"/>`;
+    for(let sc=.01;sc<D;sc+=.018*(1-sc)){w+=`<line x1="${X(sc)}" y1="${Y(sc,.44)}" x2="${X(sc)}" y2="${Y(sc,.5)}" stroke="#2a1a0f" stroke-width="${1.6*(1-sc)}"/>`;}
+    // piliers
+    for(const sp of [.0,.16,.31,.44,.55]){const s2=sp+.03*(1-sp);w+=P([[X(sp),top(sp)],[X(s2),top(s2)],[X(s2),bot(s2)],[X(sp),bot(sp)]])+` fill="#5a3820" stroke="#2a1a0f" stroke-width=".6"/>`;}
+    // soubassement
+    w+=P([[X(0),Y(0,.88)],[X(D),Y(D,.88)],[X(D),bot(D)],[X(0),bot(0)]])+` fill="#3b2414"/>`;
+    // appliques lumineuses
+    for(const sp of [.08,.235,.375,.5]){const x=X(sp),y=Y(sp,.47),r=40*(1-sp);w+=`<circle cx="${x}" cy="${y}" r="${r}" fill="url(#glow)"/><circle cx="${x}" cy="${y}" r="${3.2*(1-sp)}" fill="#fff7d6"/>`;}
+    return w;};
+  o+=wall(L,"l")+wall(R,"r");
+  // tables de lecture avec lampes vertes
+  for(const sd of [.18,.4]){const sc=1-sd/D*.75, cx=540+22*sd/D, y=250-146*sd, w=170*sc, h=9*sc, leg=26*sc;
+    o+=`<ellipse cx="${cx}" cy="${y+leg}" rx="${w*.55}" ry="${6*sc}" fill="#000" opacity=".35"/>`;
+    o+=`<rect x="${cx-w/2+6*sc}" y="${y}" width="${4*sc}" height="${leg}" fill="#2a1a0f"/><rect x="${cx+w/2-10*sc}" y="${y}" width="${4*sc}" height="${leg}" fill="#2a1a0f"/>`;
+    o+=`<rect x="${cx-w/2}" y="${y-h}" width="${w}" height="${h}" rx="1.5" fill="#8a5530"/><rect x="${cx-w/2}" y="${y-h}" width="${w}" height="${2*sc}" fill="#b07a45"/>`;
+    o+=`<rect x="${cx-w*.12}" y="${y-h-3*sc}" width="${w*.16}" height="${3*sc}" fill="#f3ead2"/>`;
+    for(const dx of [-.3,.3]){const lx=cx+dx*w,ly=y-h;o+=`<circle cx="${lx}" cy="${ly-12*sc}" r="${34*sc}" fill="url(#glow)" opacity=".9"/><rect x="${lx-1}" y="${ly-12*sc}" width="2" height="${12*sc}" fill="#c9a04e"/><rect x="${lx-6*sc}" y="${ly-2*sc}" width="${12*sc}" height="${2*sc}" fill="#c9a04e"/><path d="M${lx-13*sc} ${ly-11*sc}q${13*sc} ${-13*sc} ${26*sc} 0z" fill="#1F8A62" stroke="#0A3A2A" stroke-width="1"/>`;}
+  }
+  svg.innerHTML=o;
 }
 
 window.addEventListener("hashchange", render);
