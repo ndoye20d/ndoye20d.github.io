@@ -296,6 +296,10 @@
    type     : "Article", "Document de travail", "Note de politique", "Billet"…
    ===================================================================== */
 const ENTREES = [
+  { rubrique:"planification", type:"Tableau de bord", date:"2026-12",
+    titre:"Observatoire de la migration irrégulière au départ du Sénégal",
+    resume:"Naufrages, interceptions, arrivées aux Canaries, réponses des pouvoirs publics depuis 2000 et fil d'actualité : cartes, graphiques et notes d'analyse téléchargeables en Word, mis à jour chaque semaine.",
+    lien:"observatoire-migration/", lienTexte:"Ouvrir le tableau de bord", motsCles:["Migration","Jeunesse","Données"] },
   { rubrique:"impact", type:"Document de travail", date:"2026-10",
     titre:"Exemple — Effets d'un programme de transferts monétaires sur la sécurité alimentaire",
     resume:"Remplacez par le résumé de l'étude : question de recherche, données, méthode d'identification et principaux résultats.",
@@ -378,7 +382,8 @@ function render(){
     c.innerHTML = `
       <h2 class="section-title">Contact</h2>
       <p class="intro">Collaboration de recherche, conférence, relecture ou question sur un travail : n'hésitez pas à m'écrire.</p>
-      <p><b>Email :</b> <a href="mailto:votre.email@exemple.com">votre.email@exemple.com</a></p>`;
+      <p><b>Email :</b> <a href="mailto:nndoye20@gmail.com">nndoye20@gmail.com</a></p>
+      <p><b>Téléphone :</b> <a href="tel:+221786356707">+221 78 635 67 07</a></p>`;
   } else {
     const items = sorted().filter(e => e.rubrique === r);
     c.innerHTML = `
