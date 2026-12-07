@@ -8,6 +8,17 @@ dash.draw('sj-date', synthDate('syntheses_jour'));
 dash.draw('sg', synthDraw('synthese_globale'));
 dash.draw('sg-date', synthDate('synthese_globale'));
 dash.draw('sj-archives', (el) => { el.replaceChildren(); const d = dash.data('syntheses_jour'); if (d.status !== 'ok') return; const rows = window.OBS_tri('syntheses_jour').slice(1, 31); if (!rows.length) { const p = document.createElement('p'); p.className = 'sub'; p.textContent = 'Pas encore de synthèses précédentes.'; el.appendChild(p); return; } rows.forEach((s) => { const bloc = document.createElement('div'); bloc.className = 'synth-archive'; const h = document.createElement('h3'); h.textContent = window.OBS_dateLong(s.date); bloc.appendChild(h); const c = document.createElement('div'); window.OBS_synth(c, s); bloc.appendChild(c); el.appendChild(bloc); }); });
+window.OBS_semLib = (s) => (s && s.debut ? 'Semaine du ' + window.OBS_dateLong(s.debut) + ' au ' + window.OBS_dateLong(s.fin || s.date) : '');
+window.OBS_sjI = null; window.OBS_ssI = 0;
+window.OBS_sjRows = () => window.OBS_tri('syntheses_jour');
+window.OBS_sjIdx = (n) => { if (window.OBS_sjI === null) window.OBS_sjI = n > 1 ? 1 : 0; window.OBS_sjI = Math.max(0, Math.min(n - 1, window.OBS_sjI)); return window.OBS_sjI; };
+dash.draw('f-sjh', (sel) => { const rows = window.OBS_sjRows(); if (!rows.length) { sel.replaceChildren(); return; } const i = window.OBS_sjIdx(rows.length); sel.replaceChildren(...rows.map((s, k) => new Option(window.OBS_dateLong(s.date) + (k === 0 ? ' (la plus récente)' : ''), String(k)))); sel.value = String(i); sel.onchange = () => { window.OBS_sjI = Number(sel.value); dash.draw('sj-hist'); }; });
+dash.draw('sj-hist', (el) => { const d = dash.data('syntheses_jour'); if (d.status !== 'ok') { el.textContent = '—'; return; } const rows = window.OBS_sjRows(); if (!rows.length) { window.OBS_synth(el, null); return; } const i = window.OBS_sjIdx(rows.length); const s = rows[i]; window.OBS_synth(el, s); const h = document.createElement('div'); h.className = 'sub'; h.textContent = window.OBS_dateLong(s.date) + ' · note ' + (rows.length - i) + ' sur ' + rows.length; el.prepend(h); const p = document.getElementById('sjh-prec'); const n = document.getElementById('sjh-suiv'); if (p) p.disabled = i >= rows.length - 1; if (n) n.disabled = i <= 0; const sel = document.querySelector('[data-draw=f-sjh]'); if (sel) sel.value = String(i); });
+dash.draw('sjh-n', (el) => { const rows = window.OBS_sjRows(); el.textContent = rows.length ? rows.length + ' notes, du ' + window.OBS_dateLong(rows[rows.length - 1].date) + ' au ' + window.OBS_dateLong(rows[0].date) : '—'; });
+document.querySelectorAll('#sjh-prec').forEach((b) => b.addEventListener('click', () => { window.OBS_sjI = (window.OBS_sjI === null ? 1 : window.OBS_sjI) + 1; dash.draw('f-sjh'); dash.draw('sj-hist'); }));
+document.querySelectorAll('#sjh-suiv').forEach((b) => b.addEventListener('click', () => { window.OBS_sjI = (window.OBS_sjI === null ? 1 : window.OBS_sjI) - 1; dash.draw('f-sjh'); dash.draw('sj-hist'); }));
+dash.draw('f-ss', (sel) => { const rows = window.OBS_tri('syntheses_semaine'); if (window.OBS_ssI >= rows.length) window.OBS_ssI = 0; sel.replaceChildren(...rows.map((s, k) => new Option(window.OBS_semLib(s), String(k)))); sel.value = String(window.OBS_ssI); sel.onchange = () => { window.OBS_ssI = Number(sel.value); dash.draw('ss'); }; });
+dash.draw('ss', (el) => { const d = dash.data('syntheses_semaine'); if (d.status === 'error') { el.replaceChildren(); const p = document.createElement('p'); p.className = 'err'; p.textContent = 'La synthèse de la semaine n’a pas pu être chargée.'; el.appendChild(p); return; } if (d.status !== 'ok') { el.textContent = '—'; return; } const rows = window.OBS_tri('syntheses_semaine'); window.OBS_synth(el, rows[window.OBS_ssI] || null); });
 
 // Fichier Word (.docx) construit dans le navigateur : Arial 12, interligne 1,5, A4
 window.OBS_docx = (() => {
@@ -25,7 +36,7 @@ window.OBS_docx = (() => {
   return (titre, liste, genere) => {
     let b = para(run(titre, { b: 1, c: '1F3A5F', sz: 36 }), `<w:spacing w:after='60'/>`) + para(run('Observatoire de la migration irrégulière au départ du Sénégal', { i: 1, c: '5B6573', sz: 20 }), `<w:pBdr><w:bottom w:val='single' w:sz='8' w:space='6' w:color='1F3A5F'/></w:pBdr><w:spacing w:after='240'/>`);
     liste.forEach((s) => {
-      b += para(run(window.OBS_dateLong(s.date) + ' — ' + (s.titre || ''), { b: 1, c: '1F3A5F', sz: 28 }), `<w:keepNext/><w:spacing w:before='360' w:after='120'/>`);
+      b += para(run((window.OBS_semLib(s) || window.OBS_dateLong(s.date)) + ' — ' + (s.titre || ''), { b: 1, c: '1F3A5F', sz: 28 }), `<w:keepNext/><w:spacing w:before='360' w:after='120'/>`);
       arr(s.paragraphes).forEach((p) => { b += para(run(p), L15 + `<w:jc w:val='both'/>`); });
       arr(s.themes).forEach((th, i) => { if (!th || !th.texte) return; b += para(run((i + 1) + '. ' + th.theme, { b: 1, c: '1F3A5F', sz: 24 }), `<w:keepNext/><w:spacing w:before='200' w:after='60'/>`); b += para(run(th.texte), L15 + `<w:jc w:val='both'/>`); });
       [['POINTS CLÉS', arr(s.points_cles)], ['À SUIVRE', arr(s.a_suivre)]].forEach(([lab, it]) => { if (!it.length) return; b += para(run(lab, { b: 1, c: '5B6573', sz: 18 }), `<w:keepNext/><w:spacing w:before='160' w:after='60'/>`); it.forEach((x) => { b += para(run('▪', { c: 'C8553D' }) + '<w:r><w:tab/></w:r>' + run(x), `<w:tabs><w:tab w:val='left' w:pos='360'/></w:tabs><w:ind w:left='360' w:hanging='360'/><w:spacing w:after='40' w:line='360' w:lineRule='auto'/>`); }); });
@@ -52,10 +63,12 @@ window.OBS_docx = (() => {
     else if (quoi === 'mesures') { const m = dash.data('mesures'), i = dash.data('indicateurs'); if (m.status !== 'ok' || i.status !== 'ok' || !window.OBS_noteMesures) return; const rows = window.OBS_mfiltre(m.data); if (!rows.length) return; const s = window.OBS_noteMesures(rows, i.data); liste = [s]; titre = 'Note d’analyse – Réponses des pouvoirs publics'; nom = 'Note_reponses_publiques_' + (window.OBS_mper || 'tout') + '_' + auj(); }
     else if (quoi === 'indic') { const i = dash.data('indicateurs'); if (i.status !== 'ok' || !window.OBS_noteIndic) return; const s = window.OBS_noteIndic(i.data); liste = [s]; titre = 'Note d’analyse – Indicateurs chiffrés'; nom = 'Note_indicateurs_' + s.date; }
     else if (quoi === 'temoignages') { const t = dash.data('temoignages'); if (t.status !== 'ok' || !window.OBS_noteTg) return; const rows = window.OBS_tgSel(t.data); if (!rows.length) return; const s = window.OBS_noteTg(rows); liste = [s]; titre = 'Note d’analyse – Ce que disent les jeunes'; nom = 'Note_ce_que_disent_les_jeunes_' + window.OBS_tg + '_' + auj(); }
+    else if (quoi === 'semaine') { const s = window.OBS_tri('syntheses_semaine')[window.OBS_ssI]; if (!s) return; liste = [s]; titre = 'Synthèse de la semaine'; nom = 'Synthese_semaine_' + s.debut + '_au_' + s.fin; }
+    else if (quoi === 'jour-choisi') { const rows = window.OBS_sjRows(); if (!rows.length) return; const s = rows[window.OBS_sjIdx(rows.length)]; liste = [s]; titre = 'Note journalière'; nom = 'Note_du_' + s.date; }
     else if (quoi === 'global') { const s = window.OBS_tri('synthese_globale')[0]; if (!s) return; liste = [s]; titre = 'Synthèse globale du tableau de bord'; nom = 'Synthese_globale_' + s.date; }
-    else { liste = window.OBS_tri('syntheses_jour'); if (!liste.length) return; titre = 'Synthèses journalières'; nom = 'Syntheses_journalieres_' + liste[liste.length - 1].date + '_au_' + liste[0].date; }
+    else { liste = window.OBS_tri('syntheses_jour'); if (!liste.length) return; titre = 'Notes journalières'; nom = 'Notes_journalieres_' + liste[liste.length - 1].date + '_au_' + liste[0].date; }
     await dl.save({ filename: nom + '.docx', data: window.OBS_docx(titre, liste, auj()) });
   };
-  document.querySelectorAll('.obs .btn-dl').forEach((b) => b.addEventListener('click', () => fichier(b.dataset.quoi)));
+  document.querySelectorAll('.obs .btn-dl[data-quoi]').forEach((b) => b.addEventListener('click', () => fichier(b.dataset.quoi)));
   document.querySelectorAll('.obs .synth-actions').forEach((x) => { x.hidden = false; });
 })();

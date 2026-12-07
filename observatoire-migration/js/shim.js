@@ -1,7 +1,7 @@
 // Petit moteur autonome qui remplace l'environnement du tableau de bord Claude :
 // charge les fichiers JSON du dossier data/, calcule les valeurs dérivées et dessine les éléments marqués data-draw.
 (function () {
-  const SETS = ['evenements', 'indicateurs', 'mesures', 'regions', 'routes', 'sources', 'fond_carte', 'fond_routes', 'actualites', 'syntheses_jour', 'synthese_globale', 'temoignages'];
+  const SETS = ['evenements', 'indicateurs', 'mesures', 'regions', 'routes', 'sources', 'fond_carte', 'fond_routes', 'actualites', 'syntheses_jour', 'synthese_globale', 'temoignages', 'syntheses_semaine'];
   const store = {};
   const calcs = {};
   const draws = {};
