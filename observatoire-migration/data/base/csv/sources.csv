@@ -1,0 +1,11 @@
+﻿id;source;categorie;url;frequence;suivi
+S01;Marine nationale sénégalaise (compte X);Officiel – Sénégal;https://x.com/MarineNation_SN;Continue;Sauvetages, interceptions, bilans de naufrages
+S02;Primature – Conseils des ministres;Officiel – Sénégal;https://primature.sn/publications/conseil-des-ministres/conseil-des-ministres-du-18-novembre-2026;Hebdomadaire;Décisions et annonces du gouvernement
+S03;Agence de presse sénégalaise (via AllAfrica);Officiel – Sénégal;https://fr.allafrica.com/stories/202612030448.html;Quotidienne;Communiqués Marine, CILMI, consulats
+S04;Ministère de l'Intérieur espagnol – bilan quinzomadaire;Officiel – Espagne;https://www.interior.gob.es;Toutes les 2 semaines;Arrivées irrégulières aux Canaries
+S05;Caminando Fronteras – Monitoring du droit à la vie;ONG;https://caminandofronteras.org;Semestrielle;Morts et disparus sur les routes vers l'Espagne
+S06;OIM – Matrice de suivi des déplacements;Organisation internationale;https://dtm.iom.int;Variable;Bilans de naufrages, flux
+S07;Frontex;Organisation internationale;https://www.frontex.europa.eu;Mensuelle;Franchissements irréguliers de la route ouest-africaine
+S08;Le Soleil;Presse – Sénégal;https://lesoleil.sn;Quotidienne;Interceptions régionales, CILMI
+S09;Senego / Seneweb / Ndarinfo;Presse – Sénégal;https://senego.com;Quotidienne;Faits divers, témoignages
+S10;Consulat général du Sénégal à Dakhla (via APS);Officiel – Sénégal;https://fr.allafrica.com/stories/202611260335.html;Variable;Sénégalais interceptés au Maroc, rapatriements

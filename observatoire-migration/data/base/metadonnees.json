@@ -1,0 +1,85 @@
+{
+ "titre": "Observatoire de la migration irrégulière au départ du Sénégal – base de données",
+ "editeur": "Impact ON",
+ "version": "2026-12-09",
+ "date_mise_a_jour": "2026-12-09",
+ "url": "https://ndoye20d.github.io/observatoire-migration/",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.fr",
+ "contact": "ndoye20d@gmail.com",
+ "citation": "Impact ON (2026). Observatoire de la migration irrégulière au départ du Sénégal – base de données, version 2026-12-09. https://ndoye20d.github.io/observatoire-migration/",
+ "tables": [
+  {
+   "id": "evenements",
+   "nom": "Événements",
+   "description": "Départs, naufrages, interceptions, sauvetages, rapatriements et démantèlements de réseaux, un événement par ligne.",
+   "lignes": 22,
+   "variables": 22,
+   "couverture": "2020-10-23 – 2026-12-05"
+  },
+  {
+   "id": "indicateurs",
+   "nom": "Indicateurs",
+   "description": "Séries chiffrées : arrivées aux Canaries, mortalité, interceptions, rapatriements, poursuites judiciaires.",
+   "lignes": 61,
+   "variables": 13,
+   "couverture": "2000-01-01 – 2026-12-05"
+  },
+  {
+   "id": "temoignages",
+   "nom": "Témoignages",
+   "description": "Témoignages de jeunes candidats au départ, de rapatriés et de proches, anonymisés, codés par thème.",
+   "lignes": 66,
+   "variables": 18,
+   "couverture": "2006-05-15 – 2026-12-04"
+  },
+  {
+   "id": "mesures",
+   "nom": "Réponses publiques",
+   "description": "Mesures et annonces des pouvoirs publics et des partenaires depuis 2005.",
+   "lignes": 23,
+   "variables": 10,
+   "couverture": "2005-05-10 – 2026-12-05"
+  },
+  {
+   "id": "lieux",
+   "nom": "Lieux (référentiel)",
+   "description": "Table de référence des localités citées, avec coordonnées et rattachement administratif.",
+   "lignes": 22,
+   "variables": 10,
+   "couverture": ""
+  },
+  {
+   "id": "regions",
+   "nom": "Régions",
+   "description": "Rôle des 14 régions du Sénégal dans les départs et intensité observée.",
+   "lignes": 14,
+   "variables": 7,
+   "couverture": ""
+  },
+  {
+   "id": "routes",
+   "nom": "Routes",
+   "description": "Routes migratoires suivies, période d’activité, niveau de risque et tracé.",
+   "lignes": 7,
+   "variables": 8,
+   "couverture": ""
+  },
+  {
+   "id": "sources",
+   "nom": "Sources suivies",
+   "description": "Sources officielles, internationales et médiatiques suivies par l’Observatoire.",
+   "lignes": 10,
+   "variables": 6,
+   "couverture": ""
+  },
+  {
+   "id": "actualites",
+   "nom": "Actualités",
+   "description": "Fil d’information daté, avec résumé et lien vers l’article d’origine.",
+   "lignes": 34,
+   "variables": 8,
+   "couverture": "2026-11-14 – 2026-12-06"
+  }
+ ]
+}

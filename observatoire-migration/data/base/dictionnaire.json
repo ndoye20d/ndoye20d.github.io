@@ -1,0 +1,614 @@
+[
+ {
+  "table": "evenements",
+  "variable": "id",
+  "type": "texte",
+  "description": "Identifiant stable de la ligne"
+ },
+ {
+  "table": "evenements",
+  "variable": "date",
+  "type": "date AAAA-MM-JJ",
+  "description": "Date de l’événement ou de la publication"
+ },
+ {
+  "table": "evenements",
+  "variable": "date_fin",
+  "type": "date AAAA-MM-JJ",
+  "description": "Date de fin, pour un événement qui s’étale sur plusieurs jours"
+ },
+ {
+  "table": "evenements",
+  "variable": "annee",
+  "type": "entier",
+  "description": "Année"
+ },
+ {
+  "table": "evenements",
+  "variable": "type",
+  "type": "catégorie",
+  "description": "Type d’événement ou de mesure"
+ },
+ {
+  "table": "evenements",
+  "variable": "lieu_id",
+  "type": "texte",
+  "description": "Lieu principal, renvoie à la table lieux"
+ },
+ {
+  "table": "evenements",
+  "variable": "lieux_cites",
+  "type": "texte",
+  "description": "Tous les lieux cités, séparés par « ; »"
+ },
+ {
+  "table": "evenements",
+  "variable": "lieu_texte",
+  "type": "texte",
+  "description": "Lieu tel qu’indiqué par la source"
+ },
+ {
+  "table": "evenements",
+  "variable": "departement",
+  "type": "texte",
+  "description": "Département"
+ },
+ {
+  "table": "evenements",
+  "variable": "region",
+  "type": "texte",
+  "description": "Région administrative"
+ },
+ {
+  "table": "evenements",
+  "variable": "lat",
+  "type": "décimal",
+  "description": "Latitude (WGS 84)"
+ },
+ {
+  "table": "evenements",
+  "variable": "lon",
+  "type": "décimal",
+  "description": "Longitude (WGS 84)"
+ },
+ {
+  "table": "evenements",
+  "variable": "a_bord",
+  "type": "entier",
+  "description": "Nombre de personnes à bord"
+ },
+ {
+  "table": "evenements",
+  "variable": "morts_disparus",
+  "type": "entier",
+  "description": "Morts et disparus"
+ },
+ {
+  "table": "evenements",
+  "variable": "rescapes",
+  "type": "entier",
+  "description": "Rescapés"
+ },
+ {
+  "table": "evenements",
+  "variable": "interceptes_secourus",
+  "type": "entier",
+  "description": "Personnes interceptées ou secourues"
+ },
+ {
+  "table": "evenements",
+  "variable": "autorite",
+  "type": "texte",
+  "description": "Autorité ou organisation qui rapporte le bilan"
+ },
+ {
+  "table": "evenements",
+  "variable": "description",
+  "type": "texte",
+  "description": "Description courte"
+ },
+ {
+  "table": "evenements",
+  "variable": "type_source",
+  "type": "catégorie",
+  "description": "Nature de la source : Officiel, Autorité locale, ONG / organisation internationale, Presse"
+ },
+ {
+  "table": "evenements",
+  "variable": "statut_validation",
+  "type": "catégorie",
+  "description": "Niveau de validation de la donnée (voir la méthodologie)"
+ },
+ {
+  "table": "evenements",
+  "variable": "source",
+  "type": "texte",
+  "description": "Source principale"
+ },
+ {
+  "table": "evenements",
+  "variable": "url",
+  "type": "lien",
+  "description": "Lien vers la source"
+ },
+ {
+  "table": "indicateurs",
+  "variable": "id",
+  "type": "texte",
+  "description": "Identifiant stable de la ligne"
+ },
+ {
+  "table": "indicateurs",
+  "variable": "indicateur",
+  "type": "texte",
+  "description": "Nom de l’indicateur"
+ },
+ {
+  "table": "indicateurs",
+  "variable": "categorie",
+  "type": "catégorie",
+  "description": "Catégorie"
+ },
+ {
+  "table": "indicateurs",
+  "variable": "zone",
+  "type": "texte",
+  "description": "Zone géographique couverte"
+ },
+ {
+  "table": "indicateurs",
+  "variable": "periode_debut",
+  "type": "date AAAA-MM-JJ",
+  "description": "Début de la période"
+ },
+ {
+  "table": "indicateurs",
+  "variable": "periode_fin",
+  "type": "date AAAA-MM-JJ",
+  "description": "Fin de la période"
+ },
+ {
+  "table": "indicateurs",
+  "variable": "annee",
+  "type": "entier",
+  "description": "Année"
+ },
+ {
+  "table": "indicateurs",
+  "variable": "valeur",
+  "type": "nombre",
+  "description": "Valeur"
+ },
+ {
+  "table": "indicateurs",
+  "variable": "unite",
+  "type": "texte",
+  "description": "Unité"
+ },
+ {
+  "table": "indicateurs",
+  "variable": "source",
+  "type": "texte",
+  "description": "Source principale"
+ },
+ {
+  "table": "indicateurs",
+  "variable": "url",
+  "type": "lien",
+  "description": "Lien vers la source"
+ },
+ {
+  "table": "indicateurs",
+  "variable": "note",
+  "type": "texte",
+  "description": "Précision méthodologique"
+ },
+ {
+  "table": "indicateurs",
+  "variable": "statut_validation",
+  "type": "catégorie",
+  "description": "Niveau de validation de la donnée (voir la méthodologie)"
+ },
+ {
+  "table": "temoignages",
+  "variable": "id",
+  "type": "texte",
+  "description": "Identifiant stable de la ligne"
+ },
+ {
+  "table": "temoignages",
+  "variable": "date",
+  "type": "date AAAA-MM-JJ",
+  "description": "Date de l’événement ou de la publication"
+ },
+ {
+  "table": "temoignages",
+  "variable": "date_approximative",
+  "type": "oui/non",
+  "description": "La date est approximative (mois ou année)"
+ },
+ {
+  "table": "temoignages",
+  "variable": "role",
+  "type": "texte",
+  "description": "Métier ou situation du témoin (aucun nom n’est publié)"
+ },
+ {
+  "table": "temoignages",
+  "variable": "sexe",
+  "type": "F/M",
+  "description": "Sexe"
+ },
+ {
+  "table": "temoignages",
+  "variable": "age",
+  "type": "entier",
+  "description": "Âge déclaré"
+ },
+ {
+  "table": "temoignages",
+  "variable": "groupe",
+  "type": "catégorie",
+  "description": "Jeune (moins de 35 ans) ou proche / acteur"
+ },
+ {
+  "table": "temoignages",
+  "variable": "profil",
+  "type": "catégorie",
+  "description": "Profil du témoin"
+ },
+ {
+  "table": "temoignages",
+  "variable": "lieu_id",
+  "type": "texte",
+  "description": "Lieu principal, renvoie à la table lieux"
+ },
+ {
+  "table": "temoignages",
+  "variable": "lieu",
+  "type": "texte",
+  "description": "Localité du témoin"
+ },
+ {
+  "table": "temoignages",
+  "variable": "region",
+  "type": "texte",
+  "description": "Région administrative"
+ },
+ {
+  "table": "temoignages",
+  "variable": "resume",
+  "type": "texte",
+  "description": "Résumé du témoignage ou de l’article"
+ },
+ {
+  "table": "temoignages",
+  "variable": "themes",
+  "type": "liste",
+  "description": "Thèmes codés, séparés par « ; »"
+ },
+ {
+  "table": "temoignages",
+  "variable": "intention_partir",
+  "type": "catégorie",
+  "description": "Intention de (re)partir : Oui, Non, Incertain"
+ },
+ {
+  "table": "temoignages",
+  "variable": "mots_cles",
+  "type": "liste",
+  "description": "Mots-clés, séparés par « ; »"
+ },
+ {
+  "table": "temoignages",
+  "variable": "citation",
+  "type": "texte",
+  "description": "Citation courte rapportée par la source"
+ },
+ {
+  "table": "temoignages",
+  "variable": "source",
+  "type": "texte",
+  "description": "Source principale"
+ },
+ {
+  "table": "temoignages",
+  "variable": "url",
+  "type": "lien",
+  "description": "Lien vers la source"
+ },
+ {
+  "table": "mesures",
+  "variable": "id",
+  "type": "texte",
+  "description": "Identifiant stable de la ligne"
+ },
+ {
+  "table": "mesures",
+  "variable": "date",
+  "type": "date AAAA-MM-JJ",
+  "description": "Date de l’événement ou de la publication"
+ },
+ {
+  "table": "mesures",
+  "variable": "acteur",
+  "type": "texte",
+  "description": "Institution à l’origine de la mesure"
+ },
+ {
+  "table": "mesures",
+  "variable": "type",
+  "type": "catégorie",
+  "description": "Type d’événement ou de mesure"
+ },
+ {
+  "table": "mesures",
+  "variable": "cadre",
+  "type": "catégorie",
+  "description": "National, bilatéral ou multilatéral"
+ },
+ {
+  "table": "mesures",
+  "variable": "mesure",
+  "type": "texte",
+  "description": "Contenu de la mesure"
+ },
+ {
+  "table": "mesures",
+  "variable": "budget",
+  "type": "texte",
+  "description": "Budget annoncé, s’il est connu"
+ },
+ {
+  "table": "mesures",
+  "variable": "suivi",
+  "type": "catégorie",
+  "description": "État de mise en œuvre"
+ },
+ {
+  "table": "mesures",
+  "variable": "source",
+  "type": "texte",
+  "description": "Source principale"
+ },
+ {
+  "table": "mesures",
+  "variable": "url",
+  "type": "lien",
+  "description": "Lien vers la source"
+ },
+ {
+  "table": "lieux",
+  "variable": "lieu_id",
+  "type": "texte",
+  "description": "Lieu principal, renvoie à la table lieux"
+ },
+ {
+  "table": "lieux",
+  "variable": "nom",
+  "type": "texte",
+  "description": "Nom usuel de la localité"
+ },
+ {
+  "table": "lieux",
+  "variable": "commune",
+  "type": "texte",
+  "description": "Commune"
+ },
+ {
+  "table": "lieux",
+  "variable": "departement",
+  "type": "texte",
+  "description": "Département"
+ },
+ {
+  "table": "lieux",
+  "variable": "region",
+  "type": "texte",
+  "description": "Région administrative"
+ },
+ {
+  "table": "lieux",
+  "variable": "lat",
+  "type": "décimal",
+  "description": "Latitude (WGS 84)"
+ },
+ {
+  "table": "lieux",
+  "variable": "lon",
+  "type": "décimal",
+  "description": "Longitude (WGS 84)"
+ },
+ {
+  "table": "lieux",
+  "variable": "precision",
+  "type": "catégorie",
+  "description": "Précision des coordonnées : localité, approximative, région, aucune"
+ },
+ {
+  "table": "lieux",
+  "variable": "nb_evenements",
+  "type": "entier",
+  "description": "Nombre d’événements rattachés"
+ },
+ {
+  "table": "lieux",
+  "variable": "nb_temoignages",
+  "type": "entier",
+  "description": "Nombre de témoignages rattachés"
+ },
+ {
+  "table": "regions",
+  "variable": "region",
+  "type": "texte",
+  "description": "Région administrative"
+ },
+ {
+  "table": "regions",
+  "variable": "code",
+  "type": "texte",
+  "description": "Code court de la région"
+ },
+ {
+  "table": "regions",
+  "variable": "role",
+  "type": "texte",
+  "description": "Rôle dans les départs (départ, transit, origine)"
+ },
+ {
+  "table": "regions",
+  "variable": "intensite_0_3",
+  "type": "entier 0–3",
+  "description": "Intensité observée des départs (0 = nulle, 3 = forte)"
+ },
+ {
+  "table": "regions",
+  "variable": "localites",
+  "type": "texte",
+  "description": "Principales localités concernées"
+ },
+ {
+  "table": "regions",
+  "variable": "lat",
+  "type": "décimal",
+  "description": "Latitude (WGS 84)"
+ },
+ {
+  "table": "regions",
+  "variable": "lon",
+  "type": "décimal",
+  "description": "Longitude (WGS 84)"
+ },
+ {
+  "table": "routes",
+  "variable": "id",
+  "type": "texte",
+  "description": "Identifiant stable de la ligne"
+ },
+ {
+  "table": "routes",
+  "variable": "route",
+  "type": "texte",
+  "description": "Nom de la route"
+ },
+ {
+  "table": "routes",
+  "variable": "description",
+  "type": "texte",
+  "description": "Description courte"
+ },
+ {
+  "table": "routes",
+  "variable": "periode",
+  "type": "texte",
+  "description": "Périodes d’activité"
+ },
+ {
+  "table": "routes",
+  "variable": "risque",
+  "type": "catégorie",
+  "description": "Niveau de risque"
+ },
+ {
+  "table": "routes",
+  "variable": "statut",
+  "type": "catégorie",
+  "description": "Statut actuel de la route"
+ },
+ {
+  "table": "routes",
+  "variable": "mode",
+  "type": "catégorie",
+  "description": "Mer ou terre"
+ },
+ {
+  "table": "routes",
+  "variable": "trace_lonlat",
+  "type": "JSON",
+  "description": "Tracé simplifié [[longitude, latitude], …]"
+ },
+ {
+  "table": "sources",
+  "variable": "id",
+  "type": "texte",
+  "description": "Identifiant stable de la ligne"
+ },
+ {
+  "table": "sources",
+  "variable": "source",
+  "type": "texte",
+  "description": "Source principale"
+ },
+ {
+  "table": "sources",
+  "variable": "categorie",
+  "type": "catégorie",
+  "description": "Catégorie"
+ },
+ {
+  "table": "sources",
+  "variable": "url",
+  "type": "lien",
+  "description": "Lien vers la source"
+ },
+ {
+  "table": "sources",
+  "variable": "frequence",
+  "type": "texte",
+  "description": "Fréquence de publication"
+ },
+ {
+  "table": "sources",
+  "variable": "suivi",
+  "type": "catégorie",
+  "description": "État de mise en œuvre"
+ },
+ {
+  "table": "actualites",
+  "variable": "id",
+  "type": "texte",
+  "description": "Identifiant stable de la ligne"
+ },
+ {
+  "table": "actualites",
+  "variable": "date",
+  "type": "date AAAA-MM-JJ",
+  "description": "Date de l’événement ou de la publication"
+ },
+ {
+  "table": "actualites",
+  "variable": "categorie",
+  "type": "catégorie",
+  "description": "Rubrique de l’actualité"
+ },
+ {
+  "table": "actualites",
+  "variable": "titre",
+  "type": "texte",
+  "description": "Titre"
+ },
+ {
+  "table": "actualites",
+  "variable": "resume",
+  "type": "texte",
+  "description": "Résumé du témoignage ou de l’article"
+ },
+ {
+  "table": "actualites",
+  "variable": "region",
+  "type": "texte",
+  "description": "Région administrative"
+ },
+ {
+  "table": "actualites",
+  "variable": "source",
+  "type": "texte",
+  "description": "Source principale"
+ },
+ {
+  "table": "actualites",
+  "variable": "url",
+  "type": "lien",
+  "description": "Lien vers la source"
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "version": "2026-12-09",
+  "empreinte": "930b3c6081fc",
+  "lignes": {
+   "evenements": 22,
+   "indicateurs": 61,
+   "temoignages": 66,
+   "mesures": 23,
+   "lieux": 22,
+   "regions": 14,
+   "routes": 7,
+   "sources": 10,
+   "actualites": 34
+  },
+  "note": "Première version de la base ouverte."
+ }
+]

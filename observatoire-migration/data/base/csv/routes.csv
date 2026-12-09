@@ -1,0 +1,8 @@
+﻿id;route;description;periode;risque;statut;mode;trace_lonlat
+R1;Atlantique – Sénégal → Canaries;Pirogues depuis Dakar, Thiès, Saint-Louis, Louga, Saloum, Casamance;"2006–2008 ; 2020–aujourd'hui";Très élevé;Active;Mer;[[-17.42, 14.72], [-18.6, 16.5], [-19.2, 21.0], [-18.6, 25.5], [-17.95, 27.7]]
+R2;Atlantique – Gambie, Guinée-Bissau, Guinée → Canaries;Départs plus au sud pour contourner la surveillance;En hausse depuis 2025;Extrême;Active;Mer;[[-13.7, 9.5], [-16.3, 10.9], [-17.0, 13.4], [-19.0, 14.6], [-20.3, 19.5], [-19.7, 24.5], [-18.2, 27.5]]
+R3;Atlantique – Mauritanie → Canaries;Transit par la route puis pirogue depuis Nouadhibou ou Nouakchott;"2005–2006 ; 2023–2024";Élevé;Réduite;Terre et mer;[[-15.98, 18.08], [-17.05, 20.9], [-17.6, 23.5], [-16.6, 27.0], [-15.65, 27.85]]
+R4;Atlantique nord – Dakhla, Guelmim → Canaries;Voie terrestre via la Mauritanie puis mer;"Récurrente ; forte en 2023 et 2026";Élevé;Active;Terre et mer;[[-16.45, 15.6], [-16.0, 18.1], [-16.0, 20.8], [-15.95, 23.7], [-15.6, 26.0], [-15.4, 27.8]]
+R5;Sahara – Mali, Niger → Libye → Italie;Voie terrestre puis Méditerranée centrale;Forte 2010–2018;Très élevé;Réduite;Terre et mer;[[-16.2, 14.7], [-12.2, 14.46], [-8.0, 12.64], [0.0, 16.27], [7.99, 16.97], [14.4, 27.0], [13.19, 32.88], [12.6, 35.5]]
+R6;Algérie → Baléares;Méditerranée occidentale (1 037 morts en 2025);2024–2026;Élevé;Active;Terre et mer;[[-16.2, 14.75], [-8.0, 12.9], [-3.0, 19.5], [0.5, 27.9], [-0.64, 35.7], [2.6, 39.4]]
+R7;Aérienne – Nicaragua → Mexique → États-Unis;Environ 13 526 Sénégalais en 2022–2023;2023–2024;Moyen (coût, détention);Quasi fermée;Air;[[-17.45, 14.7], [-21.0, 15.8], [-25.6, 17.2]]

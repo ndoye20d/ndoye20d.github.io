@@ -1,0 +1,23 @@
+﻿lieu_id;nom;commune;departement;region;lat;lon;precision;nb_evenements;nb_temoignages
+L001;Mbour;Mbour;Mbour;Thiès;14.42;-16.96;localité;2;13
+L002;Bargny;Bargny;Rufisque;Dakar;14.7;-17.23;localité;2;13
+L003;Kayar;Kayar;Thiès;Thiès;14.92;-17.12;localité;0;8
+L004;Thiaroye-sur-Mer;Thiaroye-sur-Mer;Pikine;Dakar;14.75;-17.38;localité;0;6
+L005;Yoff;Yoff;Dakar;Dakar;14.76;-17.47;localité;2;2
+L006;Rufisque;Rufisque;Rufisque;Dakar;14.72;-17.27;localité;1;2
+L007;Yenne;Yenne;Rufisque;Dakar;14.62;-17.13;localité;1;0
+L008;Lac Rose;Tivaouane Peulh-Niaga;Rufisque;Dakar;14.84;-17.23;localité;0;1
+L009;Dakar;Dakar;Dakar;Dakar;14.69;-17.45;localité;1;4
+L010;Toubab Dialaw;Diass;Mbour;Thiès;14.6;-17.15;localité;1;1
+L011;Saly Portudal;Saly Portudal;Mbour;Thiès;14.45;-17.01;localité;1;0
+L012;Joal-Fadiouth;Joal-Fadiouth;Mbour;Thiès;14.17;-16.83;localité;1;2
+L013;Fass Boye;Diogo;Tivaouane;Thiès;15.2;-16.99;localité;1;1
+L014;Saint-Louis;Saint-Louis;Saint-Louis;Saint-Louis;16.03;-16.5;localité;4;3
+L015;Lompoul;Kab Gaye;Kébémer;Louga;15.44;-16.7;localité;1;2
+L016;Léona;Léona;Louga;Louga;15.5;-16.55;approximative;0;1
+L017;Kafountine;Kafountine;Bignona;Ziguinchor;12.93;-16.75;localité;2;1
+L018;Mar Lodj;Fimela;Fatick;Fatick;14.13;-16.7;localité;1;0
+L019;Tambacounda;Tambacounda;Tambacounda;Tambacounda;13.77;-13.67;localité;0;1
+L020;Baol;;;Diourbel;14.65;-16.23;région;0;1
+L021;Delta du Saloum;;;Fatick;13.85;-16.6;zone;1;0
+L900;Plusieurs localités ou haute mer;;;Plusieurs;;;aucune;5;4
