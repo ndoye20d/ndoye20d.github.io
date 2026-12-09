@@ -36,6 +36,35 @@
     }).catch(() => { $('don-n').textContent = 'Table indisponible.'; });
   };
 
+  const tableau = (t, cols, rows, fmt) => {
+    t.replaceChildren();
+    const th = el('thead'); const tr = el('tr'); cols.forEach(([, lab]) => tr.appendChild(el('th', null, lab))); th.appendChild(tr); t.appendChild(th);
+    const tb = el('tbody');
+    rows.forEach((r) => { const l = el('tr'); cols.forEach(([k]) => { const v = r[k] == null ? '' : String(r[k]); const td = el('td', null, v); td.title = v; if (fmt) fmt(td, k, r); l.appendChild(td); }); tb.appendChild(l); });
+    t.appendChild(tb);
+  };
+  get('controle_qualite.json').then((qc) => {
+    const r = qc.resume; const k = $('don-qc-kpi'); k.replaceChildren();
+    k.appendChild(kpi(String(r.Erreur), 'Erreurs'));
+    k.appendChild(kpi(String(r.Avertissement), 'Avertissements'));
+    k.appendChild(kpi(String(r.Information), 'Points à recouper ou confirmer'));
+    k.appendChild(kpi(r.part_evenements_officiels_ou_recoupes + ' %', 'Événements officiels ou recoupés'));
+    k.appendChild(kpi(r.part_indicateurs_verifies + ' %', 'Indicateurs vérifiés'));
+    const coul = { Erreur: '#c0392b', Avertissement: '#b26a00', Information: '#5b6573' };
+    const aff = () => {
+      const n = $('don-qc-niv').value;
+      const rows = qc.anomalies.filter((a) => !n || a.niveau === n);
+      tableau($('don-qc'), [['niveau', 'Niveau'], ['table', 'Table'], ['id', 'Ligne'], ['controle', 'Contrôle'], ['message', 'Message']], rows,
+        (td, c, a) => { if (c === 'niveau') { td.style.color = coul[a.niveau]; td.style.fontWeight = '600'; } });
+      if (!rows.length) { const t = $('don-qc'); const tb = t.querySelector('tbody'); const l = el('tr'); const td = el('td', null, 'Aucune anomalie.'); td.colSpan = 5; l.appendChild(td); tb.appendChild(l); }
+    };
+    $('don-qc-niv').addEventListener('change', aff); aff();
+  }).catch(() => { $('don-qc-kpi').textContent = 'Rapport indisponible.'; });
+  get('historique_modifications.json').then((h) => {
+    tableau($('don-hist'), [['date', 'Date'], ['table', 'Table'], ['id', 'Ligne'], ['operation', 'Opération'], ['variable', 'Variable'], ['ancienne_valeur', 'Ancienne valeur'], ['nouvelle_valeur', 'Nouvelle valeur']], h.slice(0, 100));
+    $('don-hist-n').textContent = h.length ? nf(h.length) + ' modification' + (h.length > 1 ? 's' : '') + ' tracée' + (h.length > 1 ? 's' : '') + (h.length > 100 ? ' (les 100 plus récentes sont affichées)' : '') : 'Aucune modification enregistrée depuis la mise en place du suivi.';
+  }).catch(() => {});
+
   Promise.all([get('metadonnees.json'), get('dictionnaire.json'), get('journal.json')]).then(([meta, dico, journal]) => {
     const tot = meta.tables.reduce((s, t) => s + t.lignes, 0);
     const vars = meta.tables.reduce((s, t) => s + t.variables, 0);

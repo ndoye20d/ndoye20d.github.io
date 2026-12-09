@@ -73,6 +73,30 @@
  },
  {
   "table": "evenements",
+  "variable": "lieu_depart",
+  "type": "texte",
+  "description": "Lieu de départ de l’embarcation, s’il est connu"
+ },
+ {
+  "table": "evenements",
+  "variable": "destination",
+  "type": "texte",
+  "description": "Destination visée ou lieu d’arrivée, s’il est connu"
+ },
+ {
+  "table": "evenements",
+  "variable": "embarcation",
+  "type": "catégorie",
+  "description": "Type d’embarcation : Pirogue, Non précisé, Sans objet (opération à terre, rapatriement)"
+ },
+ {
+  "table": "evenements",
+  "variable": "nb_embarcations",
+  "type": "entier",
+  "description": "Nombre d’embarcations concernées"
+ },
+ {
+  "table": "evenements",
   "variable": "a_bord",
   "type": "entier",
   "description": "Nombre de personnes à bord"
@@ -97,6 +121,24 @@
  },
  {
   "table": "evenements",
+  "variable": "femmes",
+  "type": "entier",
+  "description": "Nombre de femmes, si la source le précise"
+ },
+ {
+  "table": "evenements",
+  "variable": "mineurs",
+  "type": "entier",
+  "description": "Nombre de mineurs, si la source le précise"
+ },
+ {
+  "table": "evenements",
+  "variable": "nationalites",
+  "type": "texte",
+  "description": "Nationalités des personnes, avec effectifs entre parenthèses quand ils sont connus"
+ },
+ {
+  "table": "evenements",
   "variable": "autorite",
   "type": "texte",
   "description": "Autorité ou organisation qui rapporte le bilan"
@@ -115,6 +157,12 @@
  },
  {
   "table": "evenements",
+  "variable": "nb_sources",
+  "type": "entier",
+  "description": "Nombre de sources rattachées à l’événement"
+ },
+ {
+  "table": "evenements",
   "variable": "statut_validation",
   "type": "catégorie",
   "description": "Niveau de validation de la donnée (voir la méthodologie)"
@@ -127,6 +175,36 @@
  },
  {
   "table": "evenements",
+  "variable": "url",
+  "type": "lien",
+  "description": "Lien vers la source"
+ },
+ {
+  "table": "evenements_sources",
+  "variable": "evenement_id",
+  "type": "texte",
+  "description": "Identifiant de l’événement (table evenements)"
+ },
+ {
+  "table": "evenements_sources",
+  "variable": "rang",
+  "type": "entier",
+  "description": "Ordre de la source (1 = source principale)"
+ },
+ {
+  "table": "evenements_sources",
+  "variable": "role",
+  "type": "texte",
+  "description": "Source principale ou source complémentaire"
+ },
+ {
+  "table": "evenements_sources",
+  "variable": "source",
+  "type": "texte",
+  "description": "Source principale"
+ },
+ {
+  "table": "evenements_sources",
   "variable": "url",
   "type": "lien",
   "description": "Lien vers la source"

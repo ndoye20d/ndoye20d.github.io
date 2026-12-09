@@ -1,9 +1,10 @@
 [
  {
   "version": "2026-12-09",
-  "empreinte": "930b3c6081fc",
+  "empreinte": "3d2db53f2960",
   "lignes": {
    "evenements": 22,
+   "evenements_sources": 27,
    "indicateurs": 61,
    "temoignages": 66,
    "mesures": 23,
@@ -13,6 +14,6 @@
    "sources": 10,
    "actualites": 34
   },
-  "note": "Première version de la base ouverte."
+  "note": "Mise à jour des données. Sources des événements : +27"
  }
 ]

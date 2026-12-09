@@ -7,6 +7,14 @@
  "licence": "CC BY 4.0",
  "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.fr",
  "contact": "ndoye20d@gmail.com",
+ "qualite": {
+  "Erreur": 0,
+  "Avertissement": 0,
+  "Information": 55,
+  "part_evenements_officiels_ou_recoupes": 50,
+  "part_indicateurs_verifies": 64
+ },
+ "modifications_tracees": 0,
  "citation": "Impact ON (2026). Observatoire de la migration irrégulière au départ du Sénégal – base de données, version 2026-12-09. https://ndoye20d.github.io/observatoire-migration/",
  "tables": [
   {
@@ -14,8 +22,16 @@
    "nom": "Événements",
    "description": "Départs, naufrages, interceptions, sauvetages, rapatriements et démantèlements de réseaux, un événement par ligne.",
    "lignes": 22,
-   "variables": 22,
+   "variables": 30,
    "couverture": "2020-10-23 – 2026-12-05"
+  },
+  {
+   "id": "evenements_sources",
+   "nom": "Sources des événements",
+   "description": "Toutes les sources de chaque événement (source principale et sources complémentaires), pour le recoupement.",
+   "lignes": 27,
+   "variables": 5,
+   "couverture": ""
   },
   {
    "id": "indicateurs",

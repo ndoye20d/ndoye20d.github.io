@@ -1,0 +1,397 @@
+{
+ "date": "2026-12-09",
+ "resume": {
+  "Erreur": 0,
+  "Avertissement": 0,
+  "Information": 55,
+  "part_evenements_officiels_ou_recoupes": 50,
+  "part_indicateurs_verifies": 64
+ },
+ "anomalies": [
+  {
+   "niveau": "Information",
+   "table": "actualites",
+   "id": "A003",
+   "controle": "Source",
+   "message": "Lien non sécurisé (http)."
+  },
+  {
+   "niveau": "Information",
+   "table": "actualites",
+   "id": "A013",
+   "controle": "Source",
+   "message": "Lien non sécurisé (http)."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E004",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E005",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E006",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E007",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E010",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E011",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E013",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E016",
+   "controle": "Bilan",
+   "message": "Naufrage sans bilan chiffré des morts et disparus."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E017",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E021",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E022",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E022",
+   "controle": "Bilan",
+   "message": "Naufrage sans bilan chiffré des morts et disparus."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2000",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2000",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2001",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2001",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2002",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2002",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2003",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2003",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2004",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2004",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2005",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2005",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2007",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2007",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2008",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2008",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2009",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2009",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2011",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2011",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2012",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2012",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2013",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2013",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2014",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2014",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2017",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2017",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2018",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2018",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2019",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2019",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2020",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2020",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2021",
+   "controle": "Source",
+   "message": "Lien vers la source manquant."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_2021",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CF_2020",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CF_2021",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CF_2022",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CF_2023",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "temoignages",
+   "id": "T42",
+   "controle": "Source",
+   "message": "Lien non sécurisé (http)."
+  }
+ ]
+}
