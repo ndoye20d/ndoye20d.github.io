@@ -18,7 +18,7 @@
   const runAll = () => Object.keys(draws).forEach(run);
 
   window.dash = {
-    colors: ['#1f6f9f', '#d9822b', '#3a9d6e', '#8e5ea2', '#b59a00'],
+    colors: ['#0F6E9E', '#C98422', '#0E8F86', '#6B5B95', '#7D6E57'],
     data: (id) => {
       if (calcs[id]) {
         const c = calcs[id];

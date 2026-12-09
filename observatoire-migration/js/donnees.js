@@ -50,7 +50,7 @@
     k.appendChild(kpi(String(r.Information), 'Points à recouper ou confirmer'));
     k.appendChild(kpi(r.part_evenements_officiels_ou_recoupes + ' %', 'Événements officiels ou recoupés'));
     k.appendChild(kpi(r.part_indicateurs_verifies + ' %', 'Indicateurs vérifiés'));
-    const coul = { Erreur: '#c0392b', Avertissement: '#b26a00', Information: '#5b6573' };
+    const coul = { Erreur: '#E4572E', Avertissement: '#B5701A', Information: '#5C6B77' };
     const aff = () => {
       const n = $('don-qc-niv').value;
       const rows = qc.anomalies.filter((a) => !n || a.niveau === n);
