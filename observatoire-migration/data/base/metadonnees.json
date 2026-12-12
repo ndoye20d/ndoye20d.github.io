@@ -1,8 +1,8 @@
 {
  "titre": "Observatoire de la migration irrégulière au départ du Sénégal – base de données",
  "editeur": "Impact ON",
- "version": "2026-12-11",
- "date_mise_a_jour": "2026-12-11",
+ "version": "2026-12-12",
+ "date_mise_a_jour": "2026-12-12",
  "url": "https://ndoye20d.github.io/observatoire-migration/",
  "licence": "CC BY 4.0",
  "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.fr",
@@ -15,7 +15,7 @@
   "part_indicateurs_verifies": 64
  },
  "modifications_tracees": 0,
- "citation": "Impact ON (2026). Observatoire de la migration irrégulière au départ du Sénégal – base de données, version 2026-12-11. https://ndoye20d.github.io/observatoire-migration/",
+ "citation": "Impact ON (2026). Observatoire de la migration irrégulière au départ du Sénégal – base de données, version 2026-12-12. https://ndoye20d.github.io/observatoire-migration/",
  "tables": [
   {
    "id": "evenements",
@@ -93,9 +93,9 @@
    "id": "actualites",
    "nom": "Actualités",
    "description": "Fil d’information daté, avec résumé et lien vers l’article d’origine.",
-   "lignes": 53,
+   "lignes": 54,
    "variables": 8,
-   "couverture": "2026-11-14 – 2026-12-10"
+   "couverture": "2026-11-14 – 2026-12-11"
   }
  ]
 }
