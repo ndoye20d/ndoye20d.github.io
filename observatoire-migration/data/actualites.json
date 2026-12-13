@@ -1,5 +1,45 @@
 [
  {
+  "id": "A058",
+  "date": "2026-12-12",
+  "categorie": "Interceptions et sauvetages",
+  "titre": "Gambie : 154 candidats au départ interceptés à Kartong et Banjul, dont 19 Sénégalais",
+  "resume": "Le service gambien de l'immigration a intercepté le 12 décembre 154 personnes (132 Maliens, 19 Sénégalais, 2 Gambiens, 1 Burkinabè), dont 9 femmes. Elles ont été conduites au centre de Tanji pour identification, avec l'aide de la Croix-Rouge gambienne.",
+  "region": "Plusieurs",
+  "source": "Seneweb",
+  "url": "https://seneweb.com/fr/news/Immigration/migration-irreguliere-154-candidats-dont-19-senegalais-interceptes-en-gambie_n_999006275.html"
+ },
+ {
+  "id": "A057",
+  "date": "2026-12-12",
+  "categorie": "Justice et réseaux",
+  "titre": "Ziguinchor : la DNLT démantèle un réseau de 250 candidats et déjoue une tentative de corruption",
+  "resume": "L'antenne de la DNLT à Ziguinchor a démantelé un réseau qui aurait encaissé environ 125 millions de FCFA (500 000 FCFA par personne) auprès de 250 candidats, pour un départ prévu de Kayar le 10 décembre. Un convoyeur présumé venu de Gambie a été arrêté avec trois autres personnes après avoir proposé 3 millions de FCFA aux policiers pour faire libérer ses complices.",
+  "region": "Ziguinchor",
+  "source": "Senego (d'après Libération)",
+  "url": "https://senego.com/ziguinchor-un-convoyeur-propose-3-millions-fcfa-aux-policiers-pour-faire-liberer-ses-complices_2034142.html"
+ },
+ {
+  "id": "A056",
+  "date": "2026-12-11",
+  "categorie": "International",
+  "titre": "Canaries : Bruxelles prête à renforcer Frontex mais attend une demande formelle de Madrid",
+  "resume": "Dans une lettre au président canarien, le commissaire Magnus Brunner indique que l'UE peut envoyer plus d'agents de Frontex (une cinquantaine sur place) et de l'Agence pour l'asile, à condition que l'Espagne active les mécanismes européens. L'archipel a dépassé 31 000 arrivées depuis janvier ; Frontex travaille avec le Cap-Vert sur des moyens aériens.",
+  "region": "Plusieurs",
+  "source": "Vozpópuli",
+  "url": "https://www.vozpopuli.com/espana/canarias/dakar-eleva-a-9521-los-rescates-en-el-mar-mientras-bruselas-espera-la-peticion-de-madrid-para-reforzar-canarias.html"
+ },
+ {
+  "id": "A055",
+  "date": "2026-12-11",
+  "categorie": "Chiffres",
+  "titre": "Frontex : près de 17 000 franchissements vers les Canaries en novembre, un record",
+  "resume": "Selon Frontex, près de 17 000 personnes ont rejoint ou tenté de rejoindre les Canaries en novembre, le plus haut niveau mensuel jamais mesuré et presque autant que les 17 788 de toute l'année 2025. L'agence relève une majorité de Sénégalais, Marocains et Gambiens et des départs de plus en plus au sud.",
+  "region": "Plusieurs",
+  "source": "Euronews (d'après Frontex)",
+  "url": "https://es.euronews.com/2026/12/11/casi-17000-migrantes-intentan-llegar-islas-canarias-noviembre-record-historico-frontex"
+ },
+ {
   "id": "A054",
   "date": "2026-12-11",
   "categorie": "Gouvernement",
