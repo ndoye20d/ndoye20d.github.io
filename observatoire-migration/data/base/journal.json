@@ -1,20 +1,20 @@
 [
  {
   "version": "2026-12-15",
-  "empreinte": "91681b7e61a3",
+  "empreinte": "b1f6893e0643",
   "lignes": {
-   "evenements": 22,
-   "evenements_sources": 27,
+   "evenements": 37,
+   "evenements_sources": 71,
    "indicateurs": 61,
    "temoignages": 66,
    "mesures": 23,
-   "lieux": 22,
+   "lieux": 26,
    "regions": 14,
    "routes": 7,
    "sources": 10,
    "actualites": 65
   },
-  "note": "Mise à jour des données. Actualités : +4"
+  "note": "Mise à jour des données. Lieux (référentiel) : +4"
  },
  {
   "version": "2026-12-14",

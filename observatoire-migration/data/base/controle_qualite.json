@@ -3,8 +3,8 @@
  "resume": {
   "Erreur": 0,
   "Avertissement": 0,
-  "Information": 55,
-  "part_evenements_officiels_ou_recoupes": 50,
+  "Information": 60,
+  "part_evenements_officiels_ou_recoupes": 59,
   "part_indicateurs_verifies": 64
  },
  "anomalies": [
@@ -25,55 +25,6 @@
   {
    "niveau": "Information",
    "table": "evenements",
-   "id": "E004",
-   "controle": "Recoupement",
-   "message": "Événement rapporté par une seule source de presse : à recouper."
-  },
-  {
-   "niveau": "Information",
-   "table": "evenements",
-   "id": "E005",
-   "controle": "Recoupement",
-   "message": "Événement rapporté par une seule source de presse : à recouper."
-  },
-  {
-   "niveau": "Information",
-   "table": "evenements",
-   "id": "E006",
-   "controle": "Recoupement",
-   "message": "Événement rapporté par une seule source de presse : à recouper."
-  },
-  {
-   "niveau": "Information",
-   "table": "evenements",
-   "id": "E007",
-   "controle": "Recoupement",
-   "message": "Événement rapporté par une seule source de presse : à recouper."
-  },
-  {
-   "niveau": "Information",
-   "table": "evenements",
-   "id": "E010",
-   "controle": "Recoupement",
-   "message": "Événement rapporté par une seule source de presse : à recouper."
-  },
-  {
-   "niveau": "Information",
-   "table": "evenements",
-   "id": "E011",
-   "controle": "Recoupement",
-   "message": "Événement rapporté par une seule source de presse : à recouper."
-  },
-  {
-   "niveau": "Information",
-   "table": "evenements",
-   "id": "E013",
-   "controle": "Recoupement",
-   "message": "Événement rapporté par une seule source de presse : à recouper."
-  },
-  {
-   "niveau": "Information",
-   "table": "evenements",
    "id": "E016",
    "controle": "Bilan",
    "message": "Naufrage sans bilan chiffré des morts et disparus."
@@ -88,23 +39,107 @@
   {
    "niveau": "Information",
    "table": "evenements",
-   "id": "E021",
-   "controle": "Recoupement",
-   "message": "Événement rapporté par une seule source de presse : à recouper."
-  },
-  {
-   "niveau": "Information",
-   "table": "evenements",
-   "id": "E022",
-   "controle": "Recoupement",
-   "message": "Événement rapporté par une seule source de presse : à recouper."
-  },
-  {
-   "niveau": "Information",
-   "table": "evenements",
    "id": "E022",
    "controle": "Bilan",
    "message": "Naufrage sans bilan chiffré des morts et disparus."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E023",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E024",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E025",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E026",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E027",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E028",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E029",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E031",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E032",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E034",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E034",
+   "controle": "Bilan",
+   "message": "Naufrage sans bilan chiffré des morts et disparus."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E035",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E036",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E037",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
   },
   {
    "niveau": "Information",

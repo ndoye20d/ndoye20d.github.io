@@ -285,6 +285,59 @@
   ]
  },
  {
+  "lieu_id": "L022",
+  "nom": "Ziguinchor",
+  "commune": "Ziguinchor",
+  "departement": "Ziguinchor",
+  "region": "Ziguinchor",
+  "lat": 12.56,
+  "lon": -16.27,
+  "precision": "localité",
+  "alias": [
+   "ziguinchor",
+   "boudody"
+  ]
+ },
+ {
+  "lieu_id": "L023",
+  "nom": "Dionewar",
+  "commune": "Dionewar",
+  "departement": "Foundiougne",
+  "region": "Fatick",
+  "lat": 13.88,
+  "lon": -16.73,
+  "precision": "localité",
+  "alias": [
+   "dionewar"
+  ]
+ },
+ {
+  "lieu_id": "L024",
+  "nom": "Sokone",
+  "commune": "Sokone",
+  "departement": "Foundiougne",
+  "region": "Fatick",
+  "lat": 13.88,
+  "lon": -16.37,
+  "precision": "localité",
+  "alias": [
+   "sokone"
+  ]
+ },
+ {
+  "lieu_id": "L025",
+  "nom": "Niodior",
+  "commune": "Djirnda",
+  "departement": "Foundiougne",
+  "region": "Fatick",
+  "lat": 13.85,
+  "lon": -16.78,
+  "precision": "approximative",
+  "alias": [
+   "niodior"
+  ]
+ },
+ {
   "lieu_id": "L900",
   "nom": "Plusieurs localités ou haute mer",
   "commune": "",
