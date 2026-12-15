@@ -1,5 +1,45 @@
 [
  {
+  "id": "A065",
+  "date": "2026-12-15",
+  "categorie": "Interceptions et sauvetages",
+  "titre": "510 candidats secourus en une journée, la Marine dépasse 10 000 personnes depuis janvier",
+  "resume": "Le 14 décembre, la Marine nationale a secouru 510 personnes à bord de trois pirogues, sans préciser les lieux ni les nationalités. Elle annonce avoir dépassé les 10 000 personnes secourues en mer depuis le début de 2026, contre 9 521 annoncées le 9 décembre.",
+  "region": "Plusieurs",
+  "source": "PressAfrik (d'après la Marine nationale)",
+  "url": "https://www.pressafrik.com/Emigration-irreguliere-510-candidats-secourus-par-la-Marine-nationale-plus-de-10-000-en-2026_a316099.html"
+ },
+ {
+  "id": "A064",
+  "date": "2026-12-14",
+  "categorie": "Gouvernement",
+  "titre": "Rapatriements : 982 Sénégalais encore à Dakhla, six vols prévus à partir du 15 décembre",
+  "resume": "Selon le ministère des Affaires étrangères, 1 120 personnes sont rentrées du Maroc par la route et 77 femmes par avion ; 982 restaient le 13 décembre dans les centres de Bir-Gandouz et d'Argoub. Six rotations Dakhla–Diass (Air Sénégal et Royal Air Maroc) sont prévues sur trois jours, et 3 384 Sénégalais ont été rapatriés de Mauritanie depuis janvier.",
+  "region": "Plusieurs",
+  "source": "PressAfrik",
+  "url": "https://www.pressafrik.com/Rapatriement-des-Senegalais-en-detresse-le-Gouvernement-renforce-le-dispositif-au-Maroc-et-en-Mauritanie_a316089.html"
+ },
+ {
+  "id": "A063",
+  "date": "2026-12-14",
+  "categorie": "Interceptions et sauvetages",
+  "titre": "Gambie : 122 candidats au départ interpellés à Banjul, dont 9 Sénégalais",
+  "resume": "Le service gambien de l'immigration a interpellé le 13 décembre à Banjul 122 personnes (112 Gambiens, 9 Sénégalais, 2 Maliens, 1 Guinéen), dont 23 femmes et 20 mineurs. Elles ont été conduites au centre de Tanji. C'est la deuxième opération de ce type en deux jours.",
+  "region": "Plusieurs",
+  "source": "Seneweb",
+  "url": "https://www.seneweb.com/fr/news/Immigration/migration-irreguliere-122-candidats-dont-9-senegalais-arretes-a-banjul_n_999006417.html"
+ },
+ {
+  "id": "A062",
+  "date": "2026-12-14",
+  "categorie": "Interceptions et sauvetages",
+  "titre": "La Marine secourt 173 candidats au départ à une centaine de kilomètres au sud de Dakar",
+  "resume": "Une pirogue transportant 173 personnes a été secourue le 13 décembre à environ 100 km au sud de Dakar, puis ramenée à la base navale Amiral Faye Gassama. Ni les nationalités ni la présence de mineurs n'ont été précisées.",
+  "region": "Dakar",
+  "source": "Seneweb",
+  "url": "https://seneweb.com/fr/news/Immigration/emigration-irreguliere-173-candidats-secourus-par-la-marine-nationale-au-large-de-dakar_n_999006405.html"
+ },
+ {
   "id": "A061",
   "date": "2026-12-14",
   "categorie": "Gouvernement",
