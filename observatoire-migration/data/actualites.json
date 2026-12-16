@@ -1,5 +1,45 @@
 [
  {
+  "id": "A070",
+  "date": "2026-12-15",
+  "categorie": "Gouvernement",
+  "titre": "Dakhla : Air Sénégal engage quatre rotations pour rapatrier 600 Sénégalais",
+  "resume": "À la demande de l'État, Air Sénégal assure du 15 au 18 décembre quatre rotations d'environ 150 passagers en Boeing 737-800 pour le rapatriement volontaire de 600 Sénégalais de Dakhla, avec une prolongation possible. Le chiffre reste inférieur aux 982 personnes recensées à Dakhla au 13 décembre.",
+  "region": "Plusieurs",
+  "source": "Seneweb",
+  "url": "https://www.seneweb.com/fr/news/Societe/air-senegal-mobilisee-pour-le-rapatriement-volontaire-de-600-senegalais-depuis-dakhla-au-maroc_n_999006560.html"
+ },
+ {
+  "id": "A069",
+  "date": "2026-12-15",
+  "categorie": "Interceptions et sauvetages",
+  "titre": "Gambie : 87 candidats au départ interceptés à Brufut et Abuko, dont 26 Sénégalais",
+  "resume": "Le service gambien de l'immigration, appuyé par la Garde civile espagnole, a intercepté 87 personnes les 14 et 15 décembre (44 Gambiens, 26 Sénégalais, 17 autres nationalités, dont 7 femmes). Elles sont retenues au centre de Tanji.",
+  "region": "Plusieurs",
+  "source": "Vipeoples",
+  "url": "https://www.vipeoples.net/Barca-wala-Barsakh-87-migrants-interceptes-a-Brufut-et-Abuko-dont-26-Senegalais_a187010.html"
+ },
+ {
+  "id": "A068",
+  "date": "2026-12-15",
+  "categorie": "International",
+  "titre": "Les Canaries lèvent la situation d'urgence liée aux arrivées à El Hierro",
+  "resume": "Le gouvernement canarien a mis fin le 14 décembre à l'urgence de protection civile activée le 25 novembre pour El Hierro, invoquant la baisse des arrivées et la mise en place d'un dispositif sanitaire dans les centres de premier accueil.",
+  "region": "Plusieurs",
+  "source": "Noticias Latinas",
+  "url": "https://www.noticias-latinas.net/migrantes/canarias-da-concluida-emergencia-llegadas-migrantes-hierro/20261215090000027237.html"
+ },
+ {
+  "id": "A067",
+  "date": "2026-12-15",
+  "categorie": "International",
+  "titre": "El Hierro : premier cayuco en neuf jours, parti de Saint-Louis avec 74 personnes",
+  "resume": "Une pirogue partie de Saint-Louis environ cinq jours plus tôt a été secourue le 14 décembre au soir à La Restinga avec 74 personnes (70 hommes, 4 mineurs) de nationalités sénégalaise, gambienne, guinéenne et bissau-guinéenne. Deux autres embarcations (55 et 45 personnes) ont été secourues le même jour vers Lanzarote et Gran Canaria.",
+  "region": "Saint-Louis",
+  "source": "Infobae (d'après Europa Press)",
+  "url": "https://www.infobae.com/espana/agencias/2026/12/15/primer-cayuco-en-el-hierro-tras-nueve-dias-de-parentesis-74-personas-rescatadas/"
+ },
+ {
   "id": "A065",
   "date": "2026-12-15",
   "categorie": "Interceptions et sauvetages",
@@ -118,6 +158,16 @@
   "region": "Plusieurs",
   "source": "Le Soleil",
   "url": "https://lesoleil.sn/actualites/societe-fait-divers/migration-irreguliere-le-gouvernement-appelle-a-une-mobilisation-nationale/"
+ },
+ {
+  "id": "A066",
+  "date": "2026-12-10",
+  "categorie": "Société civile",
+  "titre": "Le khalife général des Tidianes appelle l'État à mieux soutenir les jeunes",
+  "resume": "Dans un message daté du 9 décembre à Tivaouane, Serigne Babacar Sy Mansour présente ses condoléances aux familles de Bargny et prie pour les disparus de Yoff. Il demande à l'État d'appuyer les jeunes en difficulté et d'agir contre l'érosion côtière à Bargny, et exhorte les jeunes à privilégier le travail et les voies légales.",
+  "region": "Thiès",
+  "source": "Dakaractu",
+  "url": "https://www.dakaractu.com/Drames-de-l-emigration-irreguliere-le-khalife-des-tidianes-appelle-l-Etat-a-soutenir-les-jeunes_a279020.html"
  },
  {
   "id": "A053",
