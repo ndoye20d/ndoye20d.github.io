@@ -1,5 +1,55 @@
 [
   {
+    "id": "A080",
+    "date": "2026-12-17",
+    "categorie": "Gouvernement",
+    "titre": "Ziguinchor : les gendarmes formés au respect des droits humains des migrants",
+    "resume": "La légion de gendarmerie de Ziguinchor tient les 17 et 18 décembre un atelier de deux jours appuyé par l'Union européenne, avec la Commission nationale des droits de l'homme. Des sessions ont déjà eu lieu à Dakar, Louga, Saint-Louis, Thiès et Kédougou.",
+    "region": "Ziguinchor",
+    "source": "Seneweb",
+    "url": "https://www.seneweb.com/fr/news/S%C3%A9curit%C3%A9/migration-irreguliere-a-ziguinchor-les-gendarmes-se-forment-a-intervenir-dans-le-respect-des-droits-humains_n_999006702.html"
+  },
+  {
+    "id": "A079",
+    "date": "2026-12-17",
+    "categorie": "Gouvernement",
+    "titre": "Journée de la diaspora : le président Faye appelle les jeunes à construire leur avenir au Sénégal",
+    "resume": "À Diamniadio, le chef de l'État a rendu hommage aux morts de la route migratoire et assuré que les retours du Maroc et de Mauritanie se poursuivent par air et par route, avec une orientation des rapatriés vers les services d'appui. Aucun chiffre ni financement nouveau n'a été annoncé.",
+    "region": "Dakar",
+    "source": "Le Soleil",
+    "url": "https://lesoleil.sn/actualites/rapatriement-letat-est-mobilise-pour-porter-assistance-aux-senegalais-en-difficulte/"
+  },
+  {
+    "id": "A078",
+    "date": "2026-12-17",
+    "categorie": "Témoignage",
+    "titre": "Un rescapé de la pirogue de Bargny raconte la traversée ; le bilan passe à 219 morts en mer",
+    "resume": "Ce père de famille de 41 ans, qui avait payé 600 euros, décrit le manque d'eau dès le cinquième jour et les corps jetés à la mer ; c'était sa deuxième tentative après un chavirement en 2023. La mairie compte désormais 176 survivants sur 395 partants et trois décès après le débarquement, contre 224 morts ou disparus annoncés le 2 décembre.",
+    "region": "Dakar",
+    "source": "Africanews (avec AFP)",
+    "url": "https://www.africanews.com/2026/12/17/a-great-catastrophe-senegalese-survivor-recounts-ordeal-of-deadly-migrant-crossing/"
+  },
+  {
+    "id": "A077",
+    "date": "2026-12-17",
+    "categorie": "International",
+    "titre": "Trois Sénégalais morts à l'hôpital de Dakhla, deux corps à rapatrier",
+    "resume": "Selon le consul général à Dakhla, trois candidats arrivés malades sont morts les 1er et 4 décembre ; l'un, originaire de Saint-Louis, doit reposer au Maroc, sa famille ayant demandé une inhumation sur place. L'APS indique que six rotations aériennes ont eu lieu depuis le 15 décembre (quatre d'Air Sénégal, deux de Royal Air Maroc).",
+    "region": "Plusieurs",
+    "source": "APS",
+    "url": "https://aps.sn/emigration-irreguliere-trois-senegalais-decedes-a-dakhla-deux-corps-en-cours-de-rapatriement-diplomate/"
+  },
+  {
+    "id": "A076",
+    "date": "2026-12-16",
+    "categorie": "International",
+    "titre": "Une pirogue partie de Ngor atteint El Hierro avec 192 personnes",
+    "resume": "Partie de Ngor (Dakar) environ six jours plus tôt, la pirogue a été secourue et conduite à La Restinga le 15 décembre au soir, avec des passagers sénégalais, guinéens et gambiens, dont 16 femmes et 2 mineurs. Un premier décompte faisait état de 194 personnes ; un homme a été hospitalisé.",
+    "region": "Dakar",
+    "source": "elDiario.es et Atlántico Hoy",
+    "url": "https://www.eldiario.es/canariasahora/migraciones/salvamento-desembarca-320-personas-rescatadas-tres-cayucos-menores-canarias_1_13742363.html"
+  },
+  {
     "id": "A074",
     "date": "2026-12-16",
     "categorie": "Société civile",
@@ -88,6 +138,16 @@
     "region": "Plusieurs",
     "source": "PressAfrik (d'après la Marine nationale)",
     "url": "https://www.pressafrik.com/Emigration-irreguliere-510-candidats-secourus-par-la-Marine-nationale-plus-de-10-000-en-2026_a316099.html"
+  },
+  {
+    "id": "A075",
+    "date": "2026-12-14",
+    "categorie": "Chiffres",
+    "titre": "Gambie : 2 828 candidats au départ interceptés en moins d'un mois",
+    "resume": "Le service gambien de l'immigration annonce 2 828 personnes interceptées en 53 opérations entre le 17 novembre et le 14 décembre, dont 371 femmes et 618 mineurs ; dix passeurs présumés sont poursuivis. La part des Sénégalais n'est pas donnée pour l'ensemble de la période.",
+    "region": "Plusieurs",
+    "source": "The Rio Times (d'après le service gambien de l'immigration)",
+    "url": "https://www.riotimesonline.com/gambia-safe-horizon-2828-migrants-intercepted-december-2026/"
   },
   {
     "id": "A064",
