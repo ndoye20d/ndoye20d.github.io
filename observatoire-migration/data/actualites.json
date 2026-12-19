@@ -1,5 +1,65 @@
 [
   {
+    "id": "A086",
+    "date": "2026-12-19",
+    "categorie": "Société civile",
+    "titre": "Mbour : l'ANPM juge les promesses faites aux jeunes insuffisamment tenues",
+    "resume": "Réunie à Mbour le 18 décembre pour la Journée internationale des migrants, l'Association nationale des partenaires migrants demande une politique de jeunesse centrée sur l'emploi et une meilleure information sur les visas et les voies légales. Elle prévoit des journées de sensibilisation et des foires aux opportunités ; les autorités n'avaient pas réagi à la publication de l'article.",
+    "region": "Thiès",
+    "source": "Sunugal24",
+    "url": "https://www.sunugal24.net/journee-internationale-migrants-anpm-etat-promesses-jeunesse-oim-304-millions/"
+  },
+  {
+    "id": "A085",
+    "date": "2026-12-18",
+    "categorie": "Société civile",
+    "titre": "Horizon Sans Frontières réclame des assises nationales sur les migrations",
+    "resume": "L'association demande des assises réunissant État, collectivités, chercheurs, familles et diaspora, un mécanisme indépendant d'évaluation des politiques migratoires et un renforcement du sauvetage en mer. Elle souhaite aussi un référent national pour les Sénégalais détenus à l'étranger et rappelle que plus de 300 étaient incarcérés au Maroc en 2024, accusés d'être passeurs ou capitaines.",
+    "region": "Plusieurs",
+    "source": "Senego",
+    "url": "https://senego.com/migrations-hsf-appelle-a-des-assises-nationales-pour-repenser-la-politique-du-senegal_2036340.html"
+  },
+  {
+    "id": "A084",
+    "date": "2026-12-18",
+    "categorie": "Société civile",
+    "titre": "Une coalition exige la transparence sur les fonds consacrés à la migration",
+    "resume": "La Coalition pour la bonne gouvernance migratoire demande à l'État et à ses partenaires un bilan consolidé des investissements et des emplois réellement créés, ainsi qu'une évaluation publique de la stratégie nationale et du CILMI. Elle cite plus de 200 milliards de FCFA investis entre 2005 et 2019, selon un rapport de la Fondation Heinrich Böll, et dit avoir saisi la Primature le 2 décembre sans réponse suffisante.",
+    "region": "Dakar",
+    "source": "PressAfrik",
+    "url": "https://www.pressafrik.com/Journee-internationale-des-migrants-la-societe-civile-exige-la-transparence-sur-les-fonds-migratoires_a316291.html"
+  },
+  {
+    "id": "A083",
+    "date": "2026-12-18",
+    "categorie": "Justice et réseaux",
+    "titre": "Trafic de migrants : le Pool judiciaire financier condamne trois prévenus et lance des mandats d'arrêt",
+    "resume": "Dans deux affaires jugées le 17 décembre, trois personnes ont été condamnées à deux ans de prison, dont un an ferme, et à une amende d'un million de FCFA chacune. L'une d'elles était aussi poursuivie pour escroquerie et complicité de falsification de documents de voyage ; deux parties civiles obtiennent 8,62 et 3,62 millions de FCFA.",
+    "region": "Dakar",
+    "source": "Senego (d'après Seneweb)",
+    "url": "https://senego.com/trafic-de-migrants-le-pool-judiciaire-financier-condamne-trois-prevenus-et-decerne-des-mandats-darret_2036245.html"
+  },
+  {
+    "id": "A082",
+    "date": "2026-12-18",
+    "categorie": "International",
+    "titre": "El Hierro : 86 personnes arrivent de Gambie après sept jours de mer, dont des Sénégalais",
+    "resume": "La pirogue a accosté à La Restinga le 18 décembre au matin avec 75 hommes, 6 femmes et 5 mineurs, de nationalités sénégalaise, gambienne, bissau-guinéenne, guinéenne et malienne. Elle était partie de Bato-Kumbu, en Gambie ; c'est au moins la troisième arrivée sur l'île depuis la levée de l'urgence, le 14 décembre.",
+    "region": "Plusieurs",
+    "source": "RTVC",
+    "url": "https://rtvc.es/llegada-migrantes-canarias-18-diciembre-2026/"
+  },
+  {
+    "id": "A081",
+    "date": "2026-12-18",
+    "categorie": "Naufrage",
+    "titre": "Ndayane : une trentaine de jeunes partis en pirogue sans nouvelles depuis 27 jours",
+    "resume": "Les familles de ce village de la Petite-Côte n'ont plus de contact avec une trentaine de jeunes qui voulaient rejoindre l'Europe. Ni le lieu d'embarquement ni la date exacte ne sont précisés, le nombre reste à confirmer et aucune autorité n'a communiqué sur cette pirogue.",
+    "region": "Thiès",
+    "source": "Seneweb",
+    "url": "https://www.seneweb.com/fr/news/Societe/ndayane-une-trentaine-de-migrants-portes-disparus-en-mer-depuis-27-jours-langoisse-grandit_n_999006783.html"
+  },
+  {
     "id": "A080",
     "date": "2026-12-17",
     "categorie": "Gouvernement",
@@ -38,6 +98,16 @@
     "region": "Plusieurs",
     "source": "APS",
     "url": "https://aps.sn/emigration-irreguliere-trois-senegalais-decedes-a-dakhla-deux-corps-en-cours-de-rapatriement-diplomate/"
+  },
+  {
+    "id": "A087",
+    "date": "2026-12-16",
+    "categorie": "Naufrage",
+    "titre": "Taiba Mbaye : huit jeunes partis de Gambie le 18 novembre portés disparus",
+    "resume": "Huit jeunes de ce village de la commune de Taiba Ndiaye (département de Tivaouane) auraient embarqué en Gambie le 18 novembre et n'ont plus donné signe de vie. Le Soleil évoque aussi une douzaine de disparus originaires de la commune de Tivaouane ; les habitants demandent l'aide des autorités pour les recherches.",
+    "region": "Thiès",
+    "source": "Le Soleil",
+    "url": "https://lesoleil.sn/actualites/societe-fait-divers/migration-irreguliere-8-jeunes-de-taiba-mbaye-portes-disparus-en-mer/"
   },
   {
     "id": "A076",
@@ -228,6 +298,16 @@
     "region": "Ziguinchor",
     "source": "Senego (d'après Libération)",
     "url": "https://senego.com/ziguinchor-un-convoyeur-propose-3-millions-fcfa-aux-policiers-pour-faire-liberer-ses-complices_2034142.html"
+  },
+  {
+    "id": "A088",
+    "date": "2026-12-11",
+    "categorie": "Naufrage",
+    "titre": "Mbour : 32 jeunes du quartier de Téfess disparus après un départ de Gambie",
+    "resume": "Partis de Gambie en pirogue avec d'autres candidats, 32 jeunes de Téfess étaient sans nouvelles depuis 23 jours le 11 décembre. Familles et pêcheurs demandent la mobilisation de tous les moyens de recherche, et la collectivité léboue a reporté ses 72 heures.",
+    "region": "Thiès",
+    "source": "Ndarinfo (d'après RFM)",
+    "url": "https://www.ndarinfo.com/Mbour-32-jeunes-de-Tefess-portes-disparus-apres-un-depart-en-pirogue-depuis-la-Gambie_a47498.html"
   },
   {
     "id": "A056",

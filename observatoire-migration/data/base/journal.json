@@ -1,5 +1,22 @@
 [
  {
+  "version": "2026-12-19",
+  "empreinte": "df5c5a82a8fd",
+  "lignes": {
+   "evenements": 37,
+   "evenements_sources": 71,
+   "indicateurs": 61,
+   "temoignages": 66,
+   "mesures": 23,
+   "lieux": 26,
+   "regions": 14,
+   "routes": 7,
+   "sources": 10,
+   "actualites": 88
+  },
+  "note": "Mise à jour des données. Actualités : +8"
+ },
+ {
   "version": "2026-12-18",
   "empreinte": "6b9f2b19a453",
   "lignes": {
