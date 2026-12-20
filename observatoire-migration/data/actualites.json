@@ -1,5 +1,35 @@
 [
   {
+    "id": "A093",
+    "date": "2026-12-20",
+    "categorie": "Politique",
+    "titre": "Abass Fall présente l'artisanat comme un rempart contre l'émigration irrégulière",
+    "resume": "À la Foire internationale de Dakar, le 19 décembre, le maire de la capitale a annoncé un milliard de FCFA pour les artisans dakarois, en partenariat avec le ministère de l'Artisanat. Les premiers décaissements sont attendus au plus tard le 10 janvier 2027.",
+    "region": "Dakar",
+    "source": "Leral",
+    "url": "https://www.leral.net/FIDAK-2026-Abass-Fall-mise-sur-l-artisanat-local-pour-freiner-l-emigration-irreguliere_a413808.html"
+  },
+  {
+    "id": "A092",
+    "date": "2026-12-19",
+    "categorie": "International",
+    "titre": "Dionewar : une ONG relaie un signalement non confirmé de passagers détenus en Tunisie",
+    "resume": "Selon Horizon Sans Frontières, la pirogue partie de Dionewar le 20 novembre vers les Canaries aurait abouti en Tunisie, où ses occupants seraient retenus dans un camp. L'association tient l'information d'un seul interlocuteur non nommé, dit ne pas avoir pu la confirmer et demande à l'État de saisir les autorités tunisiennes.",
+    "region": "Fatick",
+    "source": "Senego",
+    "url": "https://senego.com/emigration-irreguliere-hsf-sinquiete-du-sort-presume-de-senegalais-detenus-en-tunisie_2036670.html"
+  },
+  {
+    "id": "A091",
+    "date": "2026-12-19",
+    "categorie": "International",
+    "titre": "El Hierro : 296 personnes arrivent le même jour de Banjul et de Saint-Louis",
+    "resume": "Le 19 décembre, une pirogue partie de Banjul a débarqué 222 personnes à La Restinga après huit jours de mer, suivie d'une autre partie de Saint-Louis avec 74 passagers sénégalais et maliens après six jours. Les deux groupes comptaient 53 femmes et 31 mineurs ; aucun décès n'est signalé.",
+    "region": "Plusieurs",
+    "source": "RTVC",
+    "url": "https://rtvc.es/llegan-hierro-dos-cayucos-295-personas-19-diciembre-2026/"
+  },
+  {
     "id": "A086",
     "date": "2026-12-19",
     "categorie": "Société civile",
@@ -8,6 +38,16 @@
     "region": "Thiès",
     "source": "Sunugal24",
     "url": "https://www.sunugal24.net/journee-internationale-migrants-anpm-etat-promesses-jeunesse-oim-304-millions/"
+  },
+  {
+    "id": "A090",
+    "date": "2026-12-18",
+    "categorie": "Société civile",
+    "titre": "Gambie : un hommage aux morts en mer, plus de 420 Gambiens disparus en deux mois selon l'organisateur",
+    "resume": "Plusieurs centaines de personnes se sont réunies le 18 décembre sur la plage de Kotu pour la Journée internationale des migrants. L'organisateur, Ebrima Drammeh, avance plus de 420 Gambiens disparus en mer en deux mois, un chiffre associatif sans confirmation officielle.",
+    "region": "Plusieurs",
+    "source": "ABC News (avec AP)",
+    "url": "https://abcnews.com/International/wireStory/hundreds-gambia-mark-international-migrants-day-honoring-africans-139051184"
   },
   {
     "id": "A085",
@@ -98,6 +138,16 @@
     "region": "Plusieurs",
     "source": "APS",
     "url": "https://aps.sn/emigration-irreguliere-trois-senegalais-decedes-a-dakhla-deux-corps-en-cours-de-rapatriement-diplomate/"
+  },
+  {
+    "id": "A089",
+    "date": "2026-12-16",
+    "categorie": "Gouvernement",
+    "titre": "Dakar et Nouakchott veulent mieux coordonner la gestion des flux migratoires et des retours",
+    "resume": "Réunis à Dakar le 15 décembre en Grande commission mixte, les deux Premiers ministres ont réaffirmé l'application des accords du 2 juin 2025 sur la migration irrégulière, la traite et le séjour des ressortissants. Aucun chiffre sur les flux ou les retours n'a été communiqué.",
+    "region": "Plusieurs",
+    "source": "PressAfrik (d'après l'APS)",
+    "url": "https://www.pressafrik.com/%e2%80%8bSenegal-Mauritanie-Dakar-et-Nouakchott-scellent-un-nouvel-accord-face-aux-defis-securitaires-et-migratoires_a316177.html"
   },
   {
     "id": "A087",
