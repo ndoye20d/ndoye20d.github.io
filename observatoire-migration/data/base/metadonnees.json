@@ -93,7 +93,7 @@
    "id": "actualites",
    "nom": "Actualités",
    "description": "Fil d’information daté, avec résumé et lien vers l’article d’origine.",
-   "lignes": 94,
+   "lignes": 95,
    "variables": 8,
    "couverture": "2026-11-14 – 2026-12-21"
   }

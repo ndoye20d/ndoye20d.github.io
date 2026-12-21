@@ -1,7 +1,7 @@
 [
  {
   "version": "2026-12-21",
-  "empreinte": "18f11b084902",
+  "empreinte": "8f7aeb5f40cb",
   "lignes": {
    "evenements": 37,
    "evenements_sources": 71,
@@ -12,7 +12,7 @@
    "regions": 14,
    "routes": 7,
    "sources": 10,
-   "actualites": 94
+   "actualites": 95
   },
   "note": "Mise à jour des données. Actualités : +1"
  },
