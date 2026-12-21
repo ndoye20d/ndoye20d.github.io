@@ -10,26 +10,26 @@
  "qualite": {
   "Erreur": 0,
   "Avertissement": 0,
-  "Information": 60,
-  "part_evenements_officiels_ou_recoupes": 59,
-  "part_indicateurs_verifies": 64
+  "Information": 73,
+  "part_evenements_officiels_ou_recoupes": 54,
+  "part_indicateurs_verifies": 65
  },
- "modifications_tracees": 50,
+ "modifications_tracees": 111,
  "citation": "Impact ON (2026). Observatoire de la migration irrégulière au départ du Sénégal – base de données, version 2026-12-21. https://ndoye20d.github.io/observatoire-migration/",
  "tables": [
   {
    "id": "evenements",
    "nom": "Événements",
    "description": "Départs, naufrages, interceptions, sauvetages, rapatriements et démantèlements de réseaux, un événement par ligne.",
-   "lignes": 37,
+   "lignes": 48,
    "variables": 30,
-   "couverture": "2006-04-01 – 2026-12-12"
+   "couverture": "2005-12-25 – 2026-12-18"
   },
   {
    "id": "evenements_sources",
    "nom": "Sources des événements",
    "description": "Toutes les sources de chaque événement (source principale et sources complémentaires), pour le recoupement.",
-   "lignes": 71,
+   "lignes": 88,
    "variables": 5,
    "couverture": ""
   },
@@ -37,31 +37,31 @@
    "id": "indicateurs",
    "nom": "Indicateurs",
    "description": "Séries chiffrées : arrivées aux Canaries, mortalité, interceptions, rapatriements, poursuites judiciaires.",
-   "lignes": 61,
+   "lignes": 71,
    "variables": 13,
-   "couverture": "2000-01-01 – 2026-12-05"
+   "couverture": "2000-01-01 – 2026-12-13"
   },
   {
    "id": "temoignages",
    "nom": "Témoignages",
    "description": "Témoignages de jeunes candidats au départ, de rapatriés et de proches, anonymisés, codés par thème.",
-   "lignes": 66,
+   "lignes": 74,
    "variables": 18,
-   "couverture": "2006-05-15 – 2026-12-04"
+   "couverture": "2006-05-15 – 2026-12-17"
   },
   {
    "id": "mesures",
    "nom": "Réponses publiques",
    "description": "Mesures et annonces des pouvoirs publics et des partenaires depuis 2005.",
-   "lignes": 23,
+   "lignes": 32,
    "variables": 10,
-   "couverture": "2005-05-10 – 2026-12-05"
+   "couverture": "2005-05-10 – 2026-12-19"
   },
   {
    "id": "lieux",
    "nom": "Lieux (référentiel)",
    "description": "Table de référence des localités citées, avec coordonnées et rattachement administratif.",
-   "lignes": 26,
+   "lignes": 32,
    "variables": 10,
    "couverture": ""
   },

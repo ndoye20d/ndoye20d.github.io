@@ -3,9 +3,9 @@
  "resume": {
   "Erreur": 0,
   "Avertissement": 0,
-  "Information": 60,
-  "part_evenements_officiels_ou_recoupes": 59,
-  "part_indicateurs_verifies": 64
+  "Information": 73,
+  "part_evenements_officiels_ou_recoupes": 54,
+  "part_indicateurs_verifies": 65
  },
  "anomalies": [
   {
@@ -110,13 +110,6 @@
    "niveau": "Information",
    "table": "evenements",
    "id": "E034",
-   "controle": "Recoupement",
-   "message": "Événement rapporté par une seule source de presse : à recouper."
-  },
-  {
-   "niveau": "Information",
-   "table": "evenements",
-   "id": "E034",
    "controle": "Bilan",
    "message": "Naufrage sans bilan chiffré des morts et disparus."
   },
@@ -138,6 +131,83 @@
    "niveau": "Information",
    "table": "evenements",
    "id": "E037",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E039",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E041",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E043",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E043",
+   "controle": "Bilan",
+   "message": "Naufrage sans bilan chiffré des morts et disparus."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E044",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E044",
+   "controle": "Bilan",
+   "message": "Naufrage sans bilan chiffré des morts et disparus."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E045",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E045",
+   "controle": "Bilan",
+   "message": "Naufrage sans bilan chiffré des morts et disparus."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E046",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E047",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
+   "table": "evenements",
+   "id": "E048",
    "controle": "Recoupement",
    "message": "Événement rapporté par une seule source de presse : à recouper."
   },
@@ -418,6 +488,27 @@
    "niveau": "Information",
    "table": "indicateurs",
    "id": "CF_2023",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "DAKHLA_RESTANTS_2026_12_09",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "FRONTEX_CAN_2026_NOV",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "RAP_DAKHLA_ROUTE_2026_12_09",
    "controle": "Validation",
    "message": "Valeur à confirmer."
   },

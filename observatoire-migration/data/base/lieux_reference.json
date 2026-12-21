@@ -338,6 +338,87 @@
   ]
  },
  {
+  "lieu_id": "L026",
+  "nom": "Kolda",
+  "commune": "Kolda",
+  "departement": "Kolda",
+  "region": "Kolda",
+  "lat": 12.89,
+  "lon": -14.94,
+  "precision": "localité",
+  "alias": [
+   "kolda"
+  ]
+ },
+ {
+  "lieu_id": "L027",
+  "nom": "Médina Yéro Foula",
+  "commune": "Médina Yoro Foulah",
+  "departement": "Médina Yoro Foulah",
+  "region": "Kolda",
+  "lat": 13.29,
+  "lon": -14.72,
+  "precision": "approximative",
+  "alias": [
+   "médina yéro foula",
+   "médina yoro foulah"
+  ]
+ },
+ {
+  "lieu_id": "L028",
+  "nom": "Potou",
+  "commune": "Léona",
+  "departement": "Louga",
+  "region": "Louga",
+  "lat": 15.72,
+  "lon": -16.5,
+  "precision": "approximative",
+  "alias": [
+   "potou"
+  ]
+ },
+ {
+  "lieu_id": "L029",
+  "nom": "Taiba Mbaye",
+  "commune": "Taiba Ndiaye",
+  "departement": "Tivaouane",
+  "region": "Thiès",
+  "lat": 15.03,
+  "lon": -16.86,
+  "precision": "approximative",
+  "alias": [
+   "taiba mbaye",
+   "taiba ndiaye"
+  ]
+ },
+ {
+  "lieu_id": "L030",
+  "nom": "Thieppe",
+  "commune": "",
+  "departement": "",
+  "region": "Louga",
+  "lat": 15.62,
+  "lon": -16.22,
+  "precision": "approximative",
+  "alias": [
+   "thieppe"
+  ]
+ },
+ {
+  "lieu_id": "L031",
+  "nom": "Vélingara",
+  "commune": "Vélingara",
+  "departement": "Vélingara",
+  "region": "Kolda",
+  "lat": 13.15,
+  "lon": -14.11,
+  "precision": "localité",
+  "alias": [
+   "vélingara",
+   "velingara"
+  ]
+ },
+ {
   "lieu_id": "L900",
   "nom": "Plusieurs localités ou haute mer",
   "commune": "",
