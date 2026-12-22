@@ -1,5 +1,55 @@
 [
   {
+    "id": "A100",
+    "date": "2026-12-21",
+    "categorie": "Chiffres",
+    "titre": "Vingt ans de départs vers les Canaries retracés lors d'une conférence à Dakar",
+    "resume": "Le journaliste Ayoba Faye rappelle les arrivées aux Canaries : 31 600 en 2006, 39 910 en 2023, un record de 46 843 en 2024 puis 17 788 en 2025. Il évalue à près de 20 000 les morts et disparus entre 2023 et 2025, d'après Caminando Fronteras et d'autres sources.",
+    "region": "Dakar",
+    "source": "APS",
+    "url": "https://aps.sn/migration-irreguliere-un-journaliste-senegalais-retrace-vingt-ans-devolution-des-departs-vers-les-iles-canaries/"
+  },
+  {
+    "id": "A099",
+    "date": "2026-12-21",
+    "categorie": "Société civile",
+    "titre": "Diofior : le Khalife général des Khadr redoute des « îles fantômes » dans le Saloum",
+    "resume": "En tournée à Diofior, le Khalife des Khadr estime que les départs vident les îles du Saloum de leurs actifs, au point que des pirogues de pêche restent à quai faute de bras. Il appelle l'État à créer des usines de transformation (poisson, phosphate, arachide).",
+    "region": "Fatick",
+    "source": "Sunugal24",
+    "url": "https://www.sunugal24.net/khalife-general-khadr-migration-irreguliere-iles-du-saloum-iles-fantomes-diofior/"
+  },
+  {
+    "id": "A098",
+    "date": "2026-12-21",
+    "categorie": "Interceptions et sauvetages",
+    "titre": "Gambie : 32 candidats au départ interceptés à Galoyaa, dont deux Sénégalais",
+    "resume": "Le service gambien de l'immigration a intercepté le 20 décembre 32 personnes (27 Maliens, 2 Sénégalais, un Gambien, un Guinéen, un Burkinabè), dont 9 femmes et 9 mineurs, conduites au centre de Tanji pour identification.",
+    "region": "Plusieurs",
+    "source": "Leral",
+    "url": "https://www.leral.net/Gambie-32-migrants-interceptes-dont-deux-Senegalais-et-neuf-mineurs_a413951.html"
+  },
+  {
+    "id": "A097",
+    "date": "2026-12-21",
+    "categorie": "Gouvernement",
+    "titre": "Dakhla : dernier vol de rapatriement des migrants sénégalais bloqués au Maroc",
+    "resume": "Selon un communiqué du ministère, une « ultime rotation aérienne » part de Dakhla le 21 décembre, après laquelle tous les ressortissants recensés par le consulat seront rentrés. Aucun total de rapatriés n'est donné ; le recensement était passé d'environ 3 100 personnes début décembre à 982 au 13 décembre.",
+    "region": "Plusieurs",
+    "source": "APS (via AllAfrica)",
+    "url": "https://fr.allafrica.com/stories/202612210743.html"
+  },
+  {
+    "id": "A096",
+    "date": "2026-12-21",
+    "categorie": "Gouvernement",
+    "titre": "La ministre des Pêches demande des comités d'alerte dans les sites de départ",
+    "resume": "À Mbour, à l'ouverture d'un atelier d'évaluation des Conseils locaux de pêche artisanale (CLPA), Amy Mara Dièye charge la DPM et la DPSP de campagnes de sensibilisation et de comités d'alerte et de renseignement dans les sites pilotes les plus touchés par les départs, en lien avec les forces de défense et le plan d'urgence. Aucun site ni budget n'est précisé.",
+    "region": "Thiès",
+    "source": "APS",
+    "url": "https://aps.sn/migration-irreguliere-la-ministre-des-peches-annonce-des-comites-dalerte-dans-les-sites-pilotes/"
+  },
+  {
     "id": "A094",
     "date": "2026-12-21",
     "categorie": "Société civile",
