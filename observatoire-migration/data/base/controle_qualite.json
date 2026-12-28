@@ -3,9 +3,9 @@
  "resume": {
   "Erreur": 0,
   "Avertissement": 0,
-  "Information": 73,
-  "part_evenements_officiels_ou_recoupes": 54,
-  "part_indicateurs_verifies": 65
+  "Information": 78,
+  "part_evenements_officiels_ou_recoupes": 55,
+  "part_indicateurs_verifies": 61
  },
  "anomalies": [
   {
@@ -213,6 +213,13 @@
   },
   {
    "niveau": "Information",
+   "table": "evenements",
+   "id": "E050",
+   "controle": "Recoupement",
+   "message": "Événement rapporté par une seule source de presse : à recouper."
+  },
+  {
+   "niveau": "Information",
    "table": "indicateurs",
    "id": "CAN_2000",
    "controle": "Source",
@@ -460,6 +467,27 @@
    "niveau": "Information",
    "table": "indicateurs",
    "id": "CAN_2021",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_CUMUL_1994_2026",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_MNA_2026",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "CAN_PROV_2026_12_24",
    "controle": "Validation",
    "message": "Valeur à confirmer."
   },
@@ -509,6 +537,13 @@
    "niveau": "Information",
    "table": "indicateurs",
    "id": "RAP_DAKHLA_ROUTE_2026_12_09",
+   "controle": "Validation",
+   "message": "Valeur à confirmer."
+  },
+  {
+   "niveau": "Information",
+   "table": "indicateurs",
+   "id": "RAP_MAROC_TOTAL_2026",
    "controle": "Validation",
    "message": "Valeur à confirmer."
   },

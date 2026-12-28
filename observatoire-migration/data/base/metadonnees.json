@@ -10,26 +10,26 @@
  "qualite": {
   "Erreur": 0,
   "Avertissement": 0,
-  "Information": 73,
-  "part_evenements_officiels_ou_recoupes": 54,
-  "part_indicateurs_verifies": 65
+  "Information": 78,
+  "part_evenements_officiels_ou_recoupes": 55,
+  "part_indicateurs_verifies": 61
  },
- "modifications_tracees": 111,
+ "modifications_tracees": 137,
  "citation": "Impact ON (2026). Observatoire de la migration irrégulière au départ du Sénégal – base de données, version 2026-12-28. https://ndoye20d.github.io/observatoire-migration/",
  "tables": [
   {
    "id": "evenements",
    "nom": "Événements",
    "description": "Départs, naufrages, interceptions, sauvetages, rapatriements et démantèlements de réseaux, un événement par ligne.",
-   "lignes": 48,
+   "lignes": 51,
    "variables": 30,
-   "couverture": "2005-12-25 – 2026-12-18"
+   "couverture": "2005-12-25 – 2026-12-20"
   },
   {
    "id": "evenements_sources",
    "nom": "Sources des événements",
    "description": "Toutes les sources de chaque événement (source principale et sources complémentaires), pour le recoupement.",
-   "lignes": 88,
+   "lignes": 95,
    "variables": 5,
    "couverture": ""
   },
@@ -37,15 +37,15 @@
    "id": "indicateurs",
    "nom": "Indicateurs",
    "description": "Séries chiffrées : arrivées aux Canaries, mortalité, interceptions, rapatriements, poursuites judiciaires.",
-   "lignes": 71,
+   "lignes": 75,
    "variables": 13,
-   "couverture": "2000-01-01 – 2026-12-13"
+   "couverture": "1994-01-01 – 2026-12-13"
   },
   {
    "id": "temoignages",
    "nom": "Témoignages",
    "description": "Témoignages de jeunes candidats au départ, de rapatriés et de proches, anonymisés, codés par thème.",
-   "lignes": 74,
+   "lignes": 82,
    "variables": 18,
    "couverture": "2006-05-15 – 2026-12-17"
   },
@@ -53,9 +53,9 @@
    "id": "mesures",
    "nom": "Réponses publiques",
    "description": "Mesures et annonces des pouvoirs publics et des partenaires depuis 2005.",
-   "lignes": 32,
+   "lignes": 33,
    "variables": 10,
-   "couverture": "2005-05-10 – 2026-12-19"
+   "couverture": "2005-05-10 – 2026-12-20"
   },
   {
    "id": "lieux",

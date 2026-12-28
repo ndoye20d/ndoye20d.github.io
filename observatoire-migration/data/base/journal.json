@@ -1,20 +1,20 @@
 [
  {
   "version": "2026-12-28",
-  "empreinte": "a6f43b69eb47",
+  "empreinte": "a1b40f17b5e5",
   "lignes": {
-   "evenements": 48,
-   "evenements_sources": 88,
-   "indicateurs": 71,
-   "temoignages": 74,
-   "mesures": 32,
+   "evenements": 51,
+   "evenements_sources": 95,
+   "indicateurs": 75,
+   "temoignages": 82,
+   "mesures": 33,
    "lieux": 32,
    "regions": 14,
    "routes": 7,
    "sources": 10,
    "actualites": 107
   },
-  "note": "Mise à jour des données. Actualités : +2"
+  "note": "Mise à jour des données. Événements : +3 ; Sources des événements : +7 ; Indicateurs : +4 ; Témoignages : +8 ; Réponses publiques : +1"
  },
  {
   "version": "2026-12-27",
