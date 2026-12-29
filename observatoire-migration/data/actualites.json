@@ -1,5 +1,15 @@
 [
   {
+    "id": "A108",
+    "date": "2026-12-28",
+    "categorie": "Témoignage",
+    "titre": "Après cinq ans d'errance et trois tentatives, un Dakarois raconte son choix de rester",
+    "resume": "La Deutsche Welle suit un père de famille dakarois qui a connu pirogues, naufrages et prison au fil de trois tentatives infructueuses, avant de suivre une formation de deux ans en restauration ; il est aujourd'hui cuisinier. Son récit est relayé par la coalition de rescapés « Dekkil Yaakaar » pour dissuader les jeunes de partir.",
+    "region": "Dakar",
+    "source": "Deutsche Welle (via AllAfrica)",
+    "url": "https://fr.allafrica.com/stories/202612280293.html"
+  },
+  {
     "id": "A105",
     "date": "2026-12-26",
     "categorie": "Société civile",
@@ -18,6 +28,16 @@
     "region": "Plusieurs",
     "source": "RTVC (avec EFE)",
     "url": "https://rtvc.es/canarias-supera-300-000-migrantes-mar-tercio-llego-ultimos-tres-anos-24-diciembre-2026/"
+  },
+  {
+    "id": "A109",
+    "date": "2026-12-22",
+    "categorie": "Politique",
+    "titre": "FIDAK : Moustapha Cissé Lo renvoie à l'État la responsabilité de retenir les jeunes",
+    "resume": "En visite à la 34e Foire internationale de Dakar, le président de la Chambre de commerce de Diourbel, ancien député de l'APR, estime que les chambres consulaires ne peuvent pas régler seules la question migratoire et attend une politique gouvernementale ; son vice-président indique que l'État mène des consultations sur une politique migratoire.",
+    "region": "Diourbel",
+    "source": "Le Soleil",
+    "url": "https://lesoleil.sn/actualites/economie/moustapha-cisse-lo-cest-le-gouvernement-qui-doit-mettre-en-place-des-politiques-qui-peuvent-retenir-nos-jeunes-au-senegal/"
   },
   {
     "id": "A103",
