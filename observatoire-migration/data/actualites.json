@@ -1,5 +1,25 @@
 [
   {
+    "id": "A113",
+    "date": "2026-12-29",
+    "categorie": "Chiffres",
+    "titre": "Caminando Fronteras : 3 893 morts sur la route des Canaries en 2026, dont 781 parties du Sénégal",
+    "resume": "Le rapport annuel de l'ONG recense 5 735 morts sur les routes vers l'Espagne en 2026, presque le double de 2025, dont 3 893 sur la route canarienne (68 %). Les victimes parties du Sénégal atteignent 781 (+356 %), concentrées en juin, novembre et décembre, et celles parties de Gambie 2 704 ; l'ONG compte aussi 510 enfants et 418 femmes parmi les morts.",
+    "region": "Plusieurs",
+    "source": "elDiario.es / Canarias Ahora (d'après Caminando Fronteras)",
+    "url": "https://www.eldiario.es/canariasahora/migraciones/ruta-canaria-sigue-mortifera-cobra-3-900-victimas-2026_1_13763602.amp.html"
+  },
+  {
+    "id": "A112",
+    "date": "2026-12-29",
+    "categorie": "Interceptions et sauvetages",
+    "titre": "Gambie : 114 candidats au départ interceptés en quatre jours, dont 61 Sénégalais",
+    "resume": "Du 25 au 28 décembre, les services d'immigration gambiens ont intercepté 114 personnes (109 hommes, 4 femmes, un mineur) à Gunjur, Tanji, Busumbala et sur la rive nord, et arrêté quatre passeurs présumés. Les Sénégalais représentent plus de la moitié du groupe (61), devant 25 Maliens et 19 Gambiens.",
+    "region": "Plusieurs",
+    "source": "Senego",
+    "url": "https://senego.com/gambie-114-candidats-a-lemigration-irreguliere-interceptes-en-quatre-jours-dont-une-majorite-de-senegalais_2040103.html"
+  },
+  {
     "id": "A110",
     "date": "2026-12-28",
     "categorie": "Chiffres",
@@ -38,6 +58,16 @@
     "region": "Plusieurs",
     "source": "RTVC (avec EFE)",
     "url": "https://rtvc.es/canarias-supera-300-000-migrantes-mar-tercio-llego-ultimos-tres-anos-24-diciembre-2026/"
+  },
+  {
+    "id": "A111",
+    "date": "2026-12-22",
+    "categorie": "Politique",
+    "titre": "À Thiès, Talla Sylla clôt une tournée nationale consacrée à l'émigration clandestine",
+    "resume": "Au terme d'une tournée menée du sud au nord du pays, Talla Sylla qualifie l'émigration clandestine de tragédie nationale liée au manque de perspectives et aux inégalités. Il propose des centres communautaires de formation rémunérée et chiffre à 8,4 milliards FCFA la formation de 10 000 jeunes pendant trois ans, soit environ 0,3 % des 2 522 milliards envoyés par la diaspora en 2025.",
+    "region": "Thiès",
+    "source": "Dakaractu",
+    "url": "https://www.dakaractu.com/Tournee-nationale-Talla-Sylla-sur-l-emigration-clandestine-On-ne-demande-pas-a-une-jeunesse-de-tenir-bon-par-la-seule_a279470.html"
   },
   {
     "id": "A109",

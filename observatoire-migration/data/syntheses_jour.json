@@ -1,5 +1,27 @@
 [
   {
+    "id": "SJ-2027-01-01",
+    "date": "2027-01-01",
+    "titre": "L'année 2026 se clôt sur un bilan humain inédit : 781 morts parmi les personnes parties du Sénégal selon Caminando Fronteras",
+    "paragraphes": [
+      "Aucun naufrage, interception au large du Sénégal ni arrivée aux Canaries d'une pirogue partie du pays n'a été signalé les 31 décembre et 1er janvier dans les sources suivies. Le fil s'enrichit toutefois de trois informations publiées ces derniers jours et jusqu'ici absentes : le rapport annuel de Caminando Fronteras (29 décembre), l'interception en Gambie de 114 candidats au départ entre le 25 et le 28 décembre, dont 61 Sénégalais, et la clôture à Thiès, le 22 décembre, de la tournée de Talla Sylla sur l'émigration clandestine.",
+      "Le rapport de Caminando Fronteras donne la mesure de l'année : 5 735 morts sur les routes vers l'Espagne, dont 3 893 sur la route canarienne, et 781 victimes parties du Sénégal, soit 4,5 fois plus qu'en 2025, avec un pic depuis novembre. Ces chiffres n'ont rien de comparable avec le registre officiel canarien (39 morts et 231 disparus en 2026) : l'écart tient aux méthodes, l'ONG comptant aussi les embarcations disparues signalées par les familles. Il reflète néanmoins la même tendance que les arrivées, presque doublées aux Canaries (32 661 au 23 décembre).",
+      "Les interceptions en Gambie, où les Sénégalais restent majoritaires, confirment que les départs se reportent en partie vers les côtes gambiennes malgré le renforcement des contrôles au Sénégal. Le message présidentiel du 31 décembre n'a pas encore fait l'objet de comptes rendus consultables ; ses éventuelles annonces sur la migration seront intégrées dès leur publication, tout comme le bilan annuel du ministère espagnol de l'Intérieur."
+    ],
+    "points_cles": [
+      "Caminando Fronteras : 5 735 morts sur les routes vers l'Espagne en 2026, dont 3 893 sur la route canarienne",
+      "781 victimes parties du Sénégal (+356 % sur un an), 2 704 parties de Gambie",
+      "Gambie : 114 personnes interceptées du 25 au 28 décembre, dont 61 Sénégalais, et 4 passeurs présumés arrêtés",
+      "Registre officiel canarien : 39 morts et 231 disparus, un écart majeur avec les estimations de l'ONG",
+      "Aucun naufrage ni interception signalé au Sénégal les 31 décembre et 1er janvier"
+    ],
+    "a_suivre": [
+      "Bilan annuel 2026 du ministère espagnol de l'Intérieur",
+      "Contenu du message présidentiel du 31 décembre sur la migration et l'emploi des jeunes",
+      "Démarrage du plan d'urgence du CILMI (14 janvier) et conférence nationale du 18 janvier"
+    ]
+  },
+  {
     "id": "SJ-2026-12-31",
     "date": "2026-12-31",
     "titre": "Fin d'année sans nouveau drame signalé : les Canaries frôlent le double des arrivées de 2025",
